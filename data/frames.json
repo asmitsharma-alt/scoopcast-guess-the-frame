@@ -29073,5 +29073,12 @@
     "answer": "PRISCILLA",
     "year": "2023",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1793828470/scoopcast_frames/Petite_Maman_2021.jpg",
+    "answer": "PETITE MAMAN",
+    "year": "2021",
+    "tag": "classic"
   }
 ]
