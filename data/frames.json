@@ -29066,5 +29066,12 @@
     "answer": "FAST COMPANY",
     "year": "1979",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1793766311/scoopcast_frames/Priscilla_2023.jpg",
+    "answer": "PRISCILLA",
+    "year": "2023",
+    "tag": "classic"
   }
 ]
