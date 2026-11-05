@@ -29080,5 +29080,12 @@
     "answer": "PETITE MAMAN",
     "year": "2021",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589184/scoopcast_frames/The_World_of_Kanako_2014.jpg",
+    "answer": "THE WORLD OF KANAKO",
+    "year": "2014",
+    "tag": "classic"
   }
 ]
