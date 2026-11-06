@@ -29087,5 +29087,12 @@
     "answer": "THE WORLD OF KANAKO",
     "year": "2014",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1793979240/scoopcast_frames/Billion_Dollar_Brain_1967.jpg",
+    "answer": "BILLION DOLLAR BRAIN",
+    "year": "1967",
+    "tag": "classic"
   }
 ]
