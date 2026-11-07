@@ -29094,5 +29094,12 @@
     "answer": "BILLION DOLLAR BRAIN",
     "year": "1967",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794062318/scoopcast_frames/Thunderball_1965.jpg",
+    "answer": "THUNDERBALL",
+    "year": "1965",
+    "tag": "classic"
   }
 ]
