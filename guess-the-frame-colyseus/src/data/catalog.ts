@@ -14,7 +14,7 @@ export interface CatalogItem {
 }
 
 export const CATALOG: CatalogItem[] = [
-  // ── Guess The Frame (3119 Dynamic Cinema Frames) ──
+  // ── Guess The Frame (3127 Dynamic Cinema Frames) ──
   {
     id: "f_1",
     category: "frames",
@@ -28084,6 +28084,78 @@ export const CATALOG: CatalogItem[] = [
     content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794150185/scoopcast_frames/Fear_and_Loathing_In_Las_Vegas_1998.jpg",
     answer: "FEAR AND LOATHING IN LAS VEGAS",
     year: "1998",
+    tag: "classic"
+  },
+  {
+    id: "f_3120",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794168361/scoopcast_frames/In_Water_2023.jpg",
+    answer: "IN WATER",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_3121",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598528/scoopcast_frames/Tchaikovskys_Wife_2022.jpg",
+    answer: "TCHAIKOVSKY'S WIFE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_3122",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794168421/scoopcast_frames/Dark_Harvest_2023.jpg",
+    answer: "DARK HARVEST",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_3123",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598052/scoopcast_frames/The_Peoples_Joker_2022.jpg",
+    answer: "THE PEOPLE'S JOKER",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_3124",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794168434/scoopcast_frames/Master_Gardener_2022.jpg",
+    answer: "MASTER GARDENER",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_3125",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598655/scoopcast_frames/The_Last_Year_of_Darkness_2023.jpg",
+    answer: "THE LAST YEAR OF DARKNESS",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_3126",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588868/scoopcast_frames/Safety_Last_1923.jpg",
+    answer: "SAFETY LAST!",
+    year: "1923",
+    tag: "classic"
+  },
+  {
+    id: "f_3127",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794168464/scoopcast_frames/Teen_Spirit_2023.jpg",
+    answer: "TEEN SPIRIT",
+    year: "2023",
     tag: "classic"
   },
 
