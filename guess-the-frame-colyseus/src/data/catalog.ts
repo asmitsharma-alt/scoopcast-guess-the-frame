@@ -14,7 +14,7 @@ export interface CatalogItem {
 }
 
 export const CATALOG: CatalogItem[] = [
-  // ── Guess The Frame (2106 Dynamic Cinema Frames) ──
+  // ── Guess The Frame (2711 Dynamic Cinema Frames) ──
   {
     id: "f_1",
     category: "frames",
@@ -18967,6 +18967,5451 @@ export const CATALOG: CatalogItem[] = [
     content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794062318/scoopcast_frames/Thunderball_1965.jpg",
     answer: "THUNDERBALL",
     year: "1965",
+    tag: "classic"
+  },
+  {
+    id: "f_2107",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109931/scoopcast_frames/The_Batman_2022.jpg",
+    answer: "THE BATMAN",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2108",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109931/scoopcast_frames/The_Suicide_Squad_2021.jpg",
+    answer: "THE SUICIDE SQUAD",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2109",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109931/scoopcast_frames/Dune_Part_2_2021.jpg",
+    answer: "DUNE: PART 2",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2110",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589484/scoopcast_frames/God_Told_Me_To_1976.jpg",
+    answer: "GOD TOLD ME TO",
+    year: "1976",
+    tag: "classic"
+  },
+  {
+    id: "f_2111",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109935/scoopcast_frames/The_Day_of_the_Locust_1975.jpg",
+    answer: "THE DAY OF THE LOCUST",
+    year: "1975",
+    tag: "classic"
+  },
+  {
+    id: "f_2112",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597701/scoopcast_frames/The_Girl_Who_Leapt_Through_Time_2006.jpg",
+    answer: "THE GIRL WHO LEAPT THROUGH TIME",
+    year: "2006",
+    tag: "classic"
+  },
+  {
+    id: "f_2113",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109938/scoopcast_frames/Bend_of_the_River_1952.jpg",
+    answer: "BEND OF THE RIVER",
+    year: "1952",
+    tag: "classic"
+  },
+  {
+    id: "f_2114",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109941/scoopcast_frames/Oxygen_2021.jpg",
+    answer: "OXYGEN",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2115",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598522/scoopcast_frames/Hellbender_2021.jpg",
+    answer: "HELLBENDER",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2116",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109946/scoopcast_frames/Ichi_The_Killer_2001.jpg",
+    answer: "ICHI THE KILLER",
+    year: "2001",
+    tag: "classic"
+  },
+  {
+    id: "f_2117",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109946/scoopcast_frames/Spider_Man_Across_the_Spider_Verse_2023.jpg",
+    answer: "SPIDER-MAN: ACROSS THE SPIDER-VERSE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2118",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598758/scoopcast_frames/My_First_Summer_2020.jpg",
+    answer: "MY FIRST SUMMER",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2119",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109952/scoopcast_frames/The_Power_of_the_Dog_2021.jpg",
+    answer: "THE POWER OF THE DOG",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2120",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589260/scoopcast_frames/Serie_Noire_1979.jpg",
+    answer: "SERIE NOIRE",
+    year: "1979",
+    tag: "classic"
+  },
+  {
+    id: "f_2121",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109954/scoopcast_frames/Women_Talking_2022.jpg",
+    answer: "WOMEN TALKING",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2122",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109955/scoopcast_frames/Peppermint_Candy_1999.jpg",
+    answer: "PEPPERMINT CANDY",
+    year: "1999",
+    tag: "classic"
+  },
+  {
+    id: "f_2123",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598661/scoopcast_frames/Chopper_2000.jpg",
+    answer: "CHOPPER",
+    year: "2000",
+    tag: "classic"
+  },
+  {
+    id: "f_2124",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597814/scoopcast_frames/The_Mercenary_1968.jpg",
+    answer: "THE MERCENARY",
+    year: "1968",
+    tag: "classic"
+  },
+  {
+    id: "f_2125",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109959/scoopcast_frames/Believer_2018.jpg",
+    answer: "BELIEVER",
+    year: "2018",
+    tag: "classic"
+  },
+  {
+    id: "f_2126",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598521/scoopcast_frames/Woman_in_the_Dunes_1964.jpg",
+    answer: "WOMAN IN THE DUNES",
+    year: "1964",
+    tag: "classic"
+  },
+  {
+    id: "f_2127",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598050/scoopcast_frames/Society_1989.jpg",
+    answer: "SOCIETY",
+    year: "1989",
+    tag: "classic"
+  },
+  {
+    id: "f_2128",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109965/scoopcast_frames/Insomnia_1997_1997.jpg",
+    answer: "INSOMNIA (1997)",
+    year: "1997",
+    tag: "classic"
+  },
+  {
+    id: "f_2129",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598223/scoopcast_frames/Some_Kind_Of_Heaven_2020.jpg",
+    answer: "SOME KIND OF HEAVEN",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2130",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109968/scoopcast_frames/My_Animal_2023.jpg",
+    answer: "MY ANIMAL",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2131",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109969/scoopcast_frames/Diary_of_a_Mad_Housewife_1970.jpg",
+    answer: "DIARY OF A MAD HOUSEWIFE",
+    year: "1970",
+    tag: "classic"
+  },
+  {
+    id: "f_2132",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109969/scoopcast_frames/The_Cranes_Are_Flying_1957.jpg",
+    answer: "THE CRANES ARE FLYING",
+    year: "1957",
+    tag: "classic"
+  },
+  {
+    id: "f_2133",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598816/scoopcast_frames/Quadrophenia_1979.jpg",
+    answer: "QUADROPHENIA",
+    year: "1979",
+    tag: "classic"
+  },
+  {
+    id: "f_2134",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109974/scoopcast_frames/Octopussy_1983.jpg",
+    answer: "OCTOPUSSY",
+    year: "1983",
+    tag: "classic"
+  },
+  {
+    id: "f_2135",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598999/scoopcast_frames/Kate_2021.jpg",
+    answer: "KATE",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2136",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109977/scoopcast_frames/Illang_The_Wolf_Brigade_2018.jpg",
+    answer: "ILLANG: THE WOLF BRIGADE",
+    year: "2018",
+    tag: "classic"
+  },
+  {
+    id: "f_2137",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109978/scoopcast_frames/The_Big_Combo_1955.jpg",
+    answer: "THE BIG COMBO",
+    year: "1955",
+    tag: "classic"
+  },
+  {
+    id: "f_2138",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109978/scoopcast_frames/The_Sun_In_A_Net_1963.jpg",
+    answer: "THE SUN IN A NET",
+    year: "1963",
+    tag: "classic"
+  },
+  {
+    id: "f_2139",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587770/scoopcast_frames/The_Popes_Exorcist_2023.jpg",
+    answer: "THE POPE'S EXORCIST",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2140",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109982/scoopcast_frames/Memoria_2021.jpg",
+    answer: "MEMORIA",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2141",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109983/scoopcast_frames/Settlers_2021.jpg",
+    answer: "SETTLERS",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2142",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109984/scoopcast_frames/Encounter_of_the_Spooky_Kind_1980.jpg",
+    answer: "ENCOUNTER OF THE SPOOKY KIND",
+    year: "1980",
+    tag: "classic"
+  },
+  {
+    id: "f_2143",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589316/scoopcast_frames/Grave_of_the_Fireflies_1988.jpg",
+    answer: "GRAVE OF THE FIREFLIES",
+    year: "1988",
+    tag: "classic"
+  },
+  {
+    id: "f_2144",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109985/scoopcast_frames/Ferrari_2023.jpg",
+    answer: "FERRARI",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2145",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109990/scoopcast_frames/Once_Within_A_Time_2022.jpg",
+    answer: "ONCE WITHIN A TIME",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2146",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597583/scoopcast_frames/Hit_Man_2023.jpg",
+    answer: "HIT MAN",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2147",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597739/scoopcast_frames/More_Than_Ever_2022.jpg",
+    answer: "MORE THAN EVER",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2148",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589411/scoopcast_frames/Sidonie_in_Japan_2023.jpg",
+    answer: "SIDONIE IN JAPAN",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2149",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109992/scoopcast_frames/StageFright_1987.jpg",
+    answer: "STAGEFRIGHT",
+    year: "1987",
+    tag: "classic"
+  },
+  {
+    id: "f_2150",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598125/scoopcast_frames/To_Be_or_Not_To_Be_1942.jpg",
+    answer: "TO BE OR NOT TO BE",
+    year: "1942",
+    tag: "classic"
+  },
+  {
+    id: "f_2151",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598424/scoopcast_frames/Prisoners_of_the_Ghostland_2021.jpg",
+    answer: "PRISONERS OF THE GHOSTLAND",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2152",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589322/scoopcast_frames/Triangle_of_Sadness_2022.jpg",
+    answer: "TRIANGLE OF SADNESS",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2153",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109995/scoopcast_frames/At_Eternitys_Gate_2018.jpg",
+    answer: "AT ETERNITY'S GATE",
+    year: "2018",
+    tag: "classic"
+  },
+  {
+    id: "f_2154",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597570/scoopcast_frames/The_Seven_Year_Itch_1955.jpg",
+    answer: "THE SEVEN YEAR ITCH",
+    year: "1955",
+    tag: "classic"
+  },
+  {
+    id: "f_2155",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587828/scoopcast_frames/Bunny_Lake_Is_Missing_1965.jpg",
+    answer: "BUNNY LAKE IS MISSING",
+    year: "1965",
+    tag: "classic"
+  },
+  {
+    id: "f_2156",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109998/scoopcast_frames/Shoot_Em_Up_2007.jpg",
+    answer: "SHOOT 'EM UP",
+    year: "2007",
+    tag: "classic"
+  },
+  {
+    id: "f_2157",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109999/scoopcast_frames/The_Gift_2015.jpg",
+    answer: "THE GIFT",
+    year: "2015",
+    tag: "classic"
+  },
+  {
+    id: "f_2158",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794109999/scoopcast_frames/The_Apartment_1960.jpg",
+    answer: "THE APARTMENT",
+    year: "1960",
+    tag: "classic"
+  },
+  {
+    id: "f_2159",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110001/scoopcast_frames/Fiddler_On_The_Roof_1971.jpg",
+    answer: "FIDDLER ON THE ROOF",
+    year: "1971",
+    tag: "classic"
+  },
+  {
+    id: "f_2160",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597887/scoopcast_frames/The_Zone_Of_Interest_2023.jpg",
+    answer: "THE ZONE OF INTEREST",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2161",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110004/scoopcast_frames/The_War_of_the_Worlds_1953_1953.jpg",
+    answer: "THE WAR OF THE WORLDS (1953)",
+    year: "1953",
+    tag: "classic"
+  },
+  {
+    id: "f_2162",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598283/scoopcast_frames/I_Wanna_Hold_Your_Hand_1978.jpg",
+    answer: "I WANNA HOLD YOUR HAND",
+    year: "1978",
+    tag: "classic"
+  },
+  {
+    id: "f_2163",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110007/scoopcast_frames/The_Mountain_1956_1956.jpg",
+    answer: "THE MOUNTAIN (1956)",
+    year: "1956",
+    tag: "classic"
+  },
+  {
+    id: "f_2164",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598116/scoopcast_frames/Litan_1982.jpg",
+    answer: "LITAN",
+    year: "1982",
+    tag: "classic"
+  },
+  {
+    id: "f_2165",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110009/scoopcast_frames/Die_Hard_with_a_Vengeance_1995.jpg",
+    answer: "DIE HARD WITH A VENGEANCE",
+    year: "1995",
+    tag: "classic"
+  },
+  {
+    id: "f_2166",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110011/scoopcast_frames/In_The_Earth_2021.jpg",
+    answer: "IN THE EARTH",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2167",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110011/scoopcast_frames/Mon_Crime_2023.jpg",
+    answer: "MON CRIME",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2168",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110011/scoopcast_frames/The_Lost_Boys_1987.jpg",
+    answer: "THE LOST BOYS",
+    year: "1987",
+    tag: "classic"
+  },
+  {
+    id: "f_2169",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588285/scoopcast_frames/Sleeping_Beauty_1959_2022.jpg",
+    answer: "SLEEPING BEAUTY (1959)",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2170",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598580/scoopcast_frames/Universal_Soldier_The_Return_1999.jpg",
+    answer: "UNIVERSAL SOLDIER: THE RETURN",
+    year: "1999",
+    tag: "classic"
+  },
+  {
+    id: "f_2171",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587630/scoopcast_frames/Corsage_2022.jpg",
+    answer: "CORSAGE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2172",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598513/scoopcast_frames/Return_To_Seoul_2022.jpg",
+    answer: "RETURN TO SEOUL",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2173",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110020/scoopcast_frames/Last_Night_1998.jpg",
+    answer: "LAST NIGHT",
+    year: "1998",
+    tag: "classic"
+  },
+  {
+    id: "f_2174",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110022/scoopcast_frames/Moonstruck_1987.jpg",
+    answer: "MOONSTRUCK",
+    year: "1987",
+    tag: "classic"
+  },
+  {
+    id: "f_2175",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110023/scoopcast_frames/Thesis_1996.jpg",
+    answer: "THESIS",
+    year: "1996",
+    tag: "classic"
+  },
+  {
+    id: "f_2176",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110024/scoopcast_frames/The_Lodge_2019.jpg",
+    answer: "THE LODGE",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2177",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110026/scoopcast_frames/When_You_Finish_Saving_The_World_2022.jpg",
+    answer: "WHEN YOU FINISH SAVING THE WORLD",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2178",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598161/scoopcast_frames/Fire_In_The_Sky_1993.jpg",
+    answer: "FIRE IN THE SKY",
+    year: "1993",
+    tag: "classic"
+  },
+  {
+    id: "f_2179",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110031/scoopcast_frames/Suzume_2022.jpg",
+    answer: "SUZUME",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2180",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587826/scoopcast_frames/Lord_of_War_2005.jpg",
+    answer: "LORD OF WAR",
+    year: "2005",
+    tag: "classic"
+  },
+  {
+    id: "f_2181",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110033/scoopcast_frames/The_Prince_of_Tides_1991.jpg",
+    answer: "THE PRINCE OF TIDES",
+    year: "1991",
+    tag: "classic"
+  },
+  {
+    id: "f_2182",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110036/scoopcast_frames/Bugonia_2025.jpg",
+    answer: "BUGONIA",
+    year: "2025",
+    tag: "new"
+  },
+  {
+    id: "f_2183",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599078/scoopcast_frames/Licence_to_Kill_1989.jpg",
+    answer: "LICENCE TO KILL",
+    year: "1989",
+    tag: "classic"
+  },
+  {
+    id: "f_2184",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597358/scoopcast_frames/Sibyl_2019.jpg",
+    answer: "SIBYL",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2185",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597749/scoopcast_frames/Atlantics_2019.jpg",
+    answer: "ATLANTICS",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2186",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598657/scoopcast_frames/Help_2021.jpg",
+    answer: "HELP",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2187",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598763/scoopcast_frames/The_Life_of_Chuck_2024.jpg",
+    answer: "THE LIFE OF CHUCK",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2188",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110043/scoopcast_frames/The_Scent_of_Green_Papaya_1993.jpg",
+    answer: "THE SCENT OF GREEN PAPAYA",
+    year: "1993",
+    tag: "classic"
+  },
+  {
+    id: "f_2189",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597644/scoopcast_frames/Investigation_of_a_Citizen_Above_Suspicion_1970.jpg",
+    answer: "INVESTIGATION OF A CITIZEN ABOVE SUSPICION",
+    year: "1970",
+    tag: "classic"
+  },
+  {
+    id: "f_2190",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110046/scoopcast_frames/Old_2021.jpg",
+    answer: "OLD",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2191",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110047/scoopcast_frames/From_Russia_With_Love_1963.jpg",
+    answer: "FROM RUSSIA WITH LOVE",
+    year: "1963",
+    tag: "classic"
+  },
+  {
+    id: "f_2192",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597766/scoopcast_frames/Bad_Day_At_Black_Rock_1955.jpg",
+    answer: "BAD DAY AT BLACK ROCK",
+    year: "1955",
+    tag: "classic"
+  },
+  {
+    id: "f_2193",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110048/scoopcast_frames/La_Abuela_2021.jpg",
+    answer: "LA ABUELA",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2194",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597582/scoopcast_frames/A_Touch_of_Zen_1971.jpg",
+    answer: "A TOUCH OF ZEN",
+    year: "1971",
+    tag: "classic"
+  },
+  {
+    id: "f_2195",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598474/scoopcast_frames/Rye_Lane_2023.jpg",
+    answer: "RYE LANE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2196",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110051/scoopcast_frames/Shane_1953.jpg",
+    answer: "SHANE",
+    year: "1953",
+    tag: "classic"
+  },
+  {
+    id: "f_2197",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110052/scoopcast_frames/Peggy_Sue_Got_Married_1986.jpg",
+    answer: "PEGGY SUE GOT MARRIED",
+    year: "1986",
+    tag: "classic"
+  },
+  {
+    id: "f_2198",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589439/scoopcast_frames/RMN_2022.jpg",
+    answer: "R.M.N.",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2199",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110053/scoopcast_frames/Fr%C3%A9waka_2024.jpg",
+    answer: "FRÉWAKA",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2200",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110054/scoopcast_frames/Challengers_2024.jpg",
+    answer: "CHALLENGERS",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2201",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110056/scoopcast_frames/Falcon_Lake_2022.jpg",
+    answer: "FALCON LAKE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2202",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599015/scoopcast_frames/Mark_of_the_Vampire_1935.jpg",
+    answer: "MARK OF THE VAMPIRE",
+    year: "1935",
+    tag: "classic"
+  },
+  {
+    id: "f_2203",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597394/scoopcast_frames/Arabian_Nights_1974.jpg",
+    answer: "ARABIAN NIGHTS",
+    year: "1974",
+    tag: "classic"
+  },
+  {
+    id: "f_2204",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589237/scoopcast_frames/Tomorrow_Never_Dies_1997.jpg",
+    answer: "TOMORROW NEVER DIES",
+    year: "1997",
+    tag: "classic"
+  },
+  {
+    id: "f_2205",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110058/scoopcast_frames/The_Adventures_of_Buckaroo_Banzai_Across_the_8th_Dimension_1984.jpg",
+    answer: "THE ADVENTURES OF BUCKAROO BANZAI ACROSS THE 8TH DIMENSION",
+    year: "1984",
+    tag: "classic"
+  },
+  {
+    id: "f_2206",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589422/scoopcast_frames/The_Legend_of_the_7_Golden_Vampires_1974.jpg",
+    answer: "THE LEGEND OF THE 7 GOLDEN VAMPIRES",
+    year: "1974",
+    tag: "classic"
+  },
+  {
+    id: "f_2207",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110059/scoopcast_frames/Halloween_II_1981_1981.jpg",
+    answer: "HALLOWEEN II (1981)",
+    year: "1981",
+    tag: "classic"
+  },
+  {
+    id: "f_2208",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598419/scoopcast_frames/The_White_Tiger_2021.jpg",
+    answer: "THE WHITE TIGER",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2209",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598221/scoopcast_frames/To_Leslie_2022.jpg",
+    answer: "TO LESLIE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2210",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598354/scoopcast_frames/La_Verite_1960.jpg",
+    answer: "LA VERITE",
+    year: "1960",
+    tag: "classic"
+  },
+  {
+    id: "f_2211",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110066/scoopcast_frames/Bait_2019.jpg",
+    answer: "BAIT",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2212",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598837/scoopcast_frames/Le_Corbeau_1943.jpg",
+    answer: "LE CORBEAU",
+    year: "1943",
+    tag: "classic"
+  },
+  {
+    id: "f_2213",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110069/scoopcast_frames/An_Angel_At_My_Table_1990.jpg",
+    answer: "AN ANGEL AT MY TABLE",
+    year: "1990",
+    tag: "classic"
+  },
+  {
+    id: "f_2214",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588253/scoopcast_frames/The_Dead_Dont_Hurt_2023.jpg",
+    answer: "THE DEAD DON'T HURT",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2215",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110073/scoopcast_frames/Critters_1986.jpg",
+    answer: "CRITTERS",
+    year: "1986",
+    tag: "classic"
+  },
+  {
+    id: "f_2216",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599049/scoopcast_frames/The_Souvenir_Part_II_2021.jpg",
+    answer: "THE SOUVENIR: PART II",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2217",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110074/scoopcast_frames/The_Man_With_the_Golden_Gun_1974.jpg",
+    answer: "THE MAN WITH THE GOLDEN GUN",
+    year: "1974",
+    tag: "classic"
+  },
+  {
+    id: "f_2218",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110075/scoopcast_frames/The_Rocketeer_1991.jpg",
+    answer: "THE ROCKETEER",
+    year: "1991",
+    tag: "classic"
+  },
+  {
+    id: "f_2219",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597460/scoopcast_frames/Like_Someone_In_Love_2012.jpg",
+    answer: "LIKE SOMEONE IN LOVE",
+    year: "2012",
+    tag: "classic"
+  },
+  {
+    id: "f_2220",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110078/scoopcast_frames/Landscape_With_Invisible_Hand_2023.jpg",
+    answer: "LANDSCAPE WITH INVISIBLE HAND",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2221",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110079/scoopcast_frames/At_Midnight_Ill_Take_Your_Soul_1964.jpg",
+    answer: "AT MIDNIGHT I'LL TAKE YOUR SOUL",
+    year: "1964",
+    tag: "classic"
+  },
+  {
+    id: "f_2222",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598713/scoopcast_frames/Dracula_2025_Jude_2025.jpg",
+    answer: "DRACULA (2025) (JUDE)",
+    year: "2025",
+    tag: "new"
+  },
+  {
+    id: "f_2223",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110081/scoopcast_frames/A_View_to_a_Kill_1985.jpg",
+    answer: "A VIEW TO A KILL",
+    year: "1985",
+    tag: "classic"
+  },
+  {
+    id: "f_2224",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597990/scoopcast_frames/Wrong_Move_1975.jpg",
+    answer: "WRONG MOVE",
+    year: "1975",
+    tag: "classic"
+  },
+  {
+    id: "f_2225",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110084/scoopcast_frames/Goodnight_Mommy_2022_2022.jpg",
+    answer: "GOODNIGHT MOMMY (2022)",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2226",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110084/scoopcast_frames/Bringing_Up_Baby_1938.jpg",
+    answer: "BRINGING UP BABY",
+    year: "1938",
+    tag: "classic"
+  },
+  {
+    id: "f_2227",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588244/scoopcast_frames/A_Better_Tomorrow_1986.jpg",
+    answer: "A BETTER TOMORROW",
+    year: "1986",
+    tag: "classic"
+  },
+  {
+    id: "f_2228",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589304/scoopcast_frames/A_Confucian_Confusion_1994.jpg",
+    answer: "A CONFUCIAN CONFUSION",
+    year: "1994",
+    tag: "classic"
+  },
+  {
+    id: "f_2229",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599003/scoopcast_frames/Beasts_Clawing_At_Straws_2020.jpg",
+    answer: "BEASTS CLAWING AT STRAWS",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2230",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598053/scoopcast_frames/Lord_of_Misrule_2023.jpg",
+    answer: "LORD OF MISRULE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2231",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598180/scoopcast_frames/The_End_We_Start_From_2023.jpg",
+    answer: "THE END WE START FROM",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2232",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598949/scoopcast_frames/Young_and_Beautiful_2013.jpg",
+    answer: "YOUNG & BEAUTIFUL",
+    year: "2013",
+    tag: "classic"
+  },
+  {
+    id: "f_2233",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110092/scoopcast_frames/Immaculate_2024.jpg",
+    answer: "IMMACULATE",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2234",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110095/scoopcast_frames/His_House_2020.jpg",
+    answer: "HIS HOUSE",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2235",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598225/scoopcast_frames/Double_Blind_2023.jpg",
+    answer: "DOUBLE BLIND",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2236",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110099/scoopcast_frames/Suicide_Club_2001.jpg",
+    answer: "SUICIDE CLUB",
+    year: "2001",
+    tag: "classic"
+  },
+  {
+    id: "f_2237",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110099/scoopcast_frames/The_Call_2020.jpg",
+    answer: "THE CALL",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2238",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598647/scoopcast_frames/Phantom_of_the_Opera_1943_1943.jpg",
+    answer: "PHANTOM OF THE OPERA (1943)",
+    year: "1943",
+    tag: "classic"
+  },
+  {
+    id: "f_2239",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110100/scoopcast_frames/Hiroshima_Mon_Amour_1959.jpg",
+    answer: "HIROSHIMA MON AMOUR",
+    year: "1959",
+    tag: "classic"
+  },
+  {
+    id: "f_2240",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598234/scoopcast_frames/The_Royal_Hotel_2023.jpg",
+    answer: "THE ROYAL HOTEL",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2241",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110105/scoopcast_frames/Origin_2023.jpg",
+    answer: "ORIGIN",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2242",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599066/scoopcast_frames/Vigilante_1982.jpg",
+    answer: "VIGILANTE",
+    year: "1982",
+    tag: "classic"
+  },
+  {
+    id: "f_2243",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110106/scoopcast_frames/The_Toxic_Avenger_2023.jpg",
+    answer: "THE TOXIC AVENGER",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2244",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110107/scoopcast_frames/Evil_Dead_Rise_2023.jpg",
+    answer: "EVIL DEAD RISE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2245",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110110/scoopcast_frames/Norwegian_Wood_2010.jpg",
+    answer: "NORWEGIAN WOOD",
+    year: "2010",
+    tag: "classic"
+  },
+  {
+    id: "f_2246",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588252/scoopcast_frames/Army_of_Darkness_1992.jpg",
+    answer: "ARMY OF DARKNESS",
+    year: "1992",
+    tag: "classic"
+  },
+  {
+    id: "f_2247",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589437/scoopcast_frames/Red_River_1948.jpg",
+    answer: "RED RIVER",
+    year: "1948",
+    tag: "classic"
+  },
+  {
+    id: "f_2248",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110111/scoopcast_frames/One_Fine_Morning_2022.jpg",
+    answer: "ONE FINE MORNING",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2249",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110112/scoopcast_frames/Prey_2022.jpg",
+    answer: "PREY",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2250",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597690/scoopcast_frames/Beverly_Hills_Cop_II_1987.jpg",
+    answer: "BEVERLY HILLS COP II",
+    year: "1987",
+    tag: "classic"
+  },
+  {
+    id: "f_2251",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110115/scoopcast_frames/They_Cloned_Tyrone_2023.jpg",
+    answer: "THEY CLONED TYRONE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2252",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110115/scoopcast_frames/Space_is_the_Place_1974.jpg",
+    answer: "SPACE IS THE PLACE",
+    year: "1974",
+    tag: "classic"
+  },
+  {
+    id: "f_2253",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110116/scoopcast_frames/Sniper_GRIT_2023.jpg",
+    answer: "SNIPER: G.R.I.T.",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2254",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597619/scoopcast_frames/T_Blockers_2023.jpg",
+    answer: "T BLOCKERS",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2255",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598279/scoopcast_frames/In_The_Heat_Of_The_Night_1967.jpg",
+    answer: "IN THE HEAT OF THE NIGHT",
+    year: "1967",
+    tag: "classic"
+  },
+  {
+    id: "f_2256",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110119/scoopcast_frames/Meet_Me_In_St_Louis_1944.jpg",
+    answer: "MEET ME IN ST. LOUIS",
+    year: "1944",
+    tag: "classic"
+  },
+  {
+    id: "f_2257",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598709/scoopcast_frames/Joker_Folie_%C3%A0_Deux_2024.jpg",
+    answer: "JOKER: FOLIE À DEUX",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2258",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110121/scoopcast_frames/EO_2022.jpg",
+    answer: "EO",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2259",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110122/scoopcast_frames/On_The_Beach_At_Night_Alone_2017.jpg",
+    answer: "ON THE BEACH AT NIGHT ALONE",
+    year: "2017",
+    tag: "classic"
+  },
+  {
+    id: "f_2260",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110124/scoopcast_frames/Matchstick_Men_2003.jpg",
+    answer: "MATCHSTICK MEN",
+    year: "2003",
+    tag: "classic"
+  },
+  {
+    id: "f_2261",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110124/scoopcast_frames/A_Woman_Kills_1968.jpg",
+    answer: "A WOMAN KILLS",
+    year: "1968",
+    tag: "classic"
+  },
+  {
+    id: "f_2262",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110125/scoopcast_frames/Flash_Gordon_1980.jpg",
+    answer: "FLASH GORDON",
+    year: "1980",
+    tag: "classic"
+  },
+  {
+    id: "f_2263",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598524/scoopcast_frames/Frankenhooker_1990.jpg",
+    answer: "FRANKENHOOKER",
+    year: "1990",
+    tag: "classic"
+  },
+  {
+    id: "f_2264",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597801/scoopcast_frames/Fat_Girl_2001.jpg",
+    answer: "FAT GIRL",
+    year: "2001",
+    tag: "classic"
+  },
+  {
+    id: "f_2265",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598172/scoopcast_frames/Kundun_1997.jpg",
+    answer: "KUNDUN",
+    year: "1997",
+    tag: "classic"
+  },
+  {
+    id: "f_2266",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110131/scoopcast_frames/Whispering_Corridors_1998.jpg",
+    answer: "WHISPERING CORRIDORS",
+    year: "1998",
+    tag: "classic"
+  },
+  {
+    id: "f_2267",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110133/scoopcast_frames/News_of_the_World_2020.jpg",
+    answer: "NEWS OF THE WORLD",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2268",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110133/scoopcast_frames/Dog_Soldiers_2002.jpg",
+    answer: "DOG SOLDIERS",
+    year: "2002",
+    tag: "classic"
+  },
+  {
+    id: "f_2269",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589308/scoopcast_frames/Thelma_and_Louise_1991.jpg",
+    answer: "THELMA & LOUISE",
+    year: "1991",
+    tag: "classic"
+  },
+  {
+    id: "f_2270",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110142/scoopcast_frames/Rosalie_2023.jpg",
+    answer: "ROSALIE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2271",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110143/scoopcast_frames/The_Tragedy_of_Macbeth_2021.jpg",
+    answer: "THE TRAGEDY OF MACBETH",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2272",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110146/scoopcast_frames/Happening_2021.jpg",
+    answer: "HAPPENING",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2273",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110147/scoopcast_frames/Mona_Lisa_and_the_Blood_Moon_2021.jpg",
+    answer: "MONA LISA AND THE BLOOD MOON",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2274",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597451/scoopcast_frames/The_Woman_Who_Ran_2020.jpg",
+    answer: "THE WOMAN WHO RAN",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2275",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597771/scoopcast_frames/Afire_2023.jpg",
+    answer: "AFIRE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2276",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589142/scoopcast_frames/Babel_2006.jpg",
+    answer: "BABEL",
+    year: "2006",
+    tag: "classic"
+  },
+  {
+    id: "f_2277",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597935/scoopcast_frames/Poor_Things_2023.jpg",
+    answer: "POOR THINGS",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2278",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110157/scoopcast_frames/Irma_La_Douce_1963.jpg",
+    answer: "IRMA LA DOUCE",
+    year: "1963",
+    tag: "classic"
+  },
+  {
+    id: "f_2279",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110158/scoopcast_frames/The_Misfits_1961.jpg",
+    answer: "THE MISFITS",
+    year: "1961",
+    tag: "classic"
+  },
+  {
+    id: "f_2280",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110158/scoopcast_frames/Kneecap_2024.jpg",
+    answer: "KNEECAP",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2281",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110161/scoopcast_frames/Faust_1994_1994.jpg",
+    answer: "FAUST (1994)",
+    year: "1994",
+    tag: "classic"
+  },
+  {
+    id: "f_2282",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110163/scoopcast_frames/The_Suspicious_Death_of_a_Minor_1975.jpg",
+    answer: "THE SUSPICIOUS DEATH OF A MINOR",
+    year: "1975",
+    tag: "classic"
+  },
+  {
+    id: "f_2283",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110163/scoopcast_frames/Opening_Night_1977.jpg",
+    answer: "OPENING NIGHT",
+    year: "1977",
+    tag: "classic"
+  },
+  {
+    id: "f_2284",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110167/scoopcast_frames/Terrifier_2016.jpg",
+    answer: "TERRIFIER",
+    year: "2016",
+    tag: "classic"
+  },
+  {
+    id: "f_2285",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110169/scoopcast_frames/I_Spit_On_Your_Grave_1978.jpg",
+    answer: "I SPIT ON YOUR GRAVE",
+    year: "1978",
+    tag: "classic"
+  },
+  {
+    id: "f_2286",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110169/scoopcast_frames/The_Monkey_2025.jpg",
+    answer: "THE MONKEY",
+    year: "2025",
+    tag: "new"
+  },
+  {
+    id: "f_2287",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110170/scoopcast_frames/Red_White_and_Blue_2020.jpg",
+    answer: "RED, WHITE & BLUE",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2288",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110171/scoopcast_frames/Lovers_Rock_2020.jpg",
+    answer: "LOVER'S ROCK",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2289",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598096/scoopcast_frames/Aladdin_1992.jpg",
+    answer: "ALADDIN",
+    year: "1992",
+    tag: "classic"
+  },
+  {
+    id: "f_2290",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597936/scoopcast_frames/Revealer_2022.jpg",
+    answer: "REVEALER",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2291",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110175/scoopcast_frames/Moon_Garden_2022.jpg",
+    answer: "MOON GARDEN",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2292",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110175/scoopcast_frames/Gods_Creatures_2022.jpg",
+    answer: "GOD'S CREATURES",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2293",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597761/scoopcast_frames/Sissy_2022.jpg",
+    answer: "SISSY",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2294",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110178/scoopcast_frames/Invasion_of_the_Body_Snatchers_1978_1978.jpg",
+    answer: "INVASION OF THE BODY SNATCHERS (1978)",
+    year: "1978",
+    tag: "classic"
+  },
+  {
+    id: "f_2295",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110180/scoopcast_frames/She_Is_Conann_2023.jpg",
+    answer: "SHE IS CONANN",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2296",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110180/scoopcast_frames/A_Day_At_The_Races_1937.jpg",
+    answer: "A DAY AT THE RACES",
+    year: "1937",
+    tag: "classic"
+  },
+  {
+    id: "f_2297",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110180/scoopcast_frames/Riceboy_Sleeps_2022.jpg",
+    answer: "RICEBOY SLEEPS",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2298",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110181/scoopcast_frames/Teenage_Mutant_Ninja_Turtles_Mutant_Mayhem_2023.jpg",
+    answer: "TEENAGE MUTANT NINJA TURTLES: MUTANT MAYHEM",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2299",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110183/scoopcast_frames/Misericordia_2024.jpg",
+    answer: "MISERICORDIA",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2300",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110184/scoopcast_frames/The_Case_of_the_Scorpions_Tail_1971.jpg",
+    answer: "THE CASE OF THE SCORPION'S TAIL",
+    year: "1971",
+    tag: "classic"
+  },
+  {
+    id: "f_2301",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598761/scoopcast_frames/Wait_Until_Dark_1967.jpg",
+    answer: "WAIT UNTIL DARK",
+    year: "1967",
+    tag: "classic"
+  },
+  {
+    id: "f_2302",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597510/scoopcast_frames/Fresh_2022.jpg",
+    answer: "FRESH",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2303",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599012/scoopcast_frames/Pulse_2001.jpg",
+    answer: "PULSE",
+    year: "2001",
+    tag: "classic"
+  },
+  {
+    id: "f_2304",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110185/scoopcast_frames/The_Bikeriders_2023.jpg",
+    answer: "THE BIKERIDERS",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2305",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110186/scoopcast_frames/Bloodsuckers_2021.jpg",
+    answer: "BLOODSUCKERS",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2306",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110187/scoopcast_frames/Beau_Is_Afraid_2023.jpg",
+    answer: "BEAU IS AFRAID",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2307",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110189/scoopcast_frames/The_Pod_Generation_2023.jpg",
+    answer: "THE POD GENERATION",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2308",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588824/scoopcast_frames/Fremont_2023.jpg",
+    answer: "FREMONT",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2309",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110190/scoopcast_frames/Angel_Face_1952.jpg",
+    answer: "ANGEL FACE",
+    year: "1952",
+    tag: "classic"
+  },
+  {
+    id: "f_2310",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588074/scoopcast_frames/Pearls_of_the_Deep_1965.jpg",
+    answer: "PEARLS OF THE DEEP",
+    year: "1965",
+    tag: "classic"
+  },
+  {
+    id: "f_2311",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110191/scoopcast_frames/Okis_Movie_2010.jpg",
+    answer: "OKI'S MOVIE",
+    year: "2010",
+    tag: "classic"
+  },
+  {
+    id: "f_2312",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110193/scoopcast_frames/Mad_Fate_2023.jpg",
+    answer: "MAD FATE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2313",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588869/scoopcast_frames/The_Last_Emperor_1987.jpg",
+    answer: "THE LAST EMPEROR",
+    year: "1987",
+    tag: "classic"
+  },
+  {
+    id: "f_2314",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110194/scoopcast_frames/Pandora_and_the_Flying_Dutchman_1951.jpg",
+    answer: "PANDORA AND THE FLYING DUTCHMAN",
+    year: "1951",
+    tag: "classic"
+  },
+  {
+    id: "f_2315",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598285/scoopcast_frames/Uzumaki_2000.jpg",
+    answer: "UZUMAKI",
+    year: "2000",
+    tag: "classic"
+  },
+  {
+    id: "f_2316",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598704/scoopcast_frames/King_of_New_York_1990.jpg",
+    answer: "KING OF NEW YORK",
+    year: "1990",
+    tag: "classic"
+  },
+  {
+    id: "f_2317",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598007/scoopcast_frames/Comrades_Almost_A_Love_Story_1996.jpg",
+    answer: "COMRADES: ALMOST A LOVE STORY",
+    year: "1996",
+    tag: "classic"
+  },
+  {
+    id: "f_2318",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110206/scoopcast_frames/Glass_Onion_2022.jpg",
+    answer: "GLASS ONION",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2319",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110207/scoopcast_frames/Apollo_10%C2%BD_A_Space_Age_Childhood_2022.jpg",
+    answer: "APOLLO 10½: A SPACE AGE CHILDHOOD",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2320",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110209/scoopcast_frames/Beanpole_2019.jpg",
+    answer: "BEANPOLE",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2321",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598175/scoopcast_frames/The_Feeling_That_the_Time_for_Doing_Something_Has_Passed_2023.jpg",
+    answer: "THE FEELING THAT THE TIME FOR DOING SOMETHING HAS PASSED",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2322",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598114/scoopcast_frames/Close_Your_Eyes_2023.jpg",
+    answer: "CLOSE YOUR EYES",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2323",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110217/scoopcast_frames/Vulcanizadora_2024.jpg",
+    answer: "VULCANIZADORA",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2324",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110220/scoopcast_frames/Ringu_1998.jpg",
+    answer: "RINGU",
+    year: "1998",
+    tag: "classic"
+  },
+  {
+    id: "f_2325",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598820/scoopcast_frames/Sisu_2022.jpg",
+    answer: "SISU",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2326",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597769/scoopcast_frames/A_Streetcar_Named_Desire_1951.jpg",
+    answer: "A STREETCAR NAMED DESIRE",
+    year: "1951",
+    tag: "classic"
+  },
+  {
+    id: "f_2327",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110223/scoopcast_frames/Body_Snatchers_1993.jpg",
+    answer: "BODY SNATCHERS",
+    year: "1993",
+    tag: "classic"
+  },
+  {
+    id: "f_2328",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110225/scoopcast_frames/The_Living_Daylights_1987.jpg",
+    answer: "THE LIVING DAYLIGHTS",
+    year: "1987",
+    tag: "classic"
+  },
+  {
+    id: "f_2329",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110229/scoopcast_frames/Rouge_1987.jpg",
+    answer: "ROUGE",
+    year: "1987",
+    tag: "classic"
+  },
+  {
+    id: "f_2330",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597687/scoopcast_frames/Blackbird_Blackbird_Blackberry_2023.jpg",
+    answer: "BLACKBIRD BLACKBIRD BLACKBERRY",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2331",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597708/scoopcast_frames/Saltburn_2023.jpg",
+    answer: "SALTBURN",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2332",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110233/scoopcast_frames/The_Abyss_1989.jpg",
+    answer: "THE ABYSS",
+    year: "1989",
+    tag: "classic"
+  },
+  {
+    id: "f_2333",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110234/scoopcast_frames/Wild_Zero_1999.jpg",
+    answer: "WILD ZERO",
+    year: "1999",
+    tag: "classic"
+  },
+  {
+    id: "f_2334",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598531/scoopcast_frames/May_December_2023.jpg",
+    answer: "MAY DECEMBER",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2335",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598274/scoopcast_frames/Eyimofe_This_Is_My_Desire_2020.jpg",
+    answer: "EYIMOFE (THIS IS MY DESIRE)",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2336",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589370/scoopcast_frames/The_Big_Easy_1986.jpg",
+    answer: "THE BIG EASY",
+    year: "1986",
+    tag: "classic"
+  },
+  {
+    id: "f_2337",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110236/scoopcast_frames/Ip_Man_2008.jpg",
+    answer: "IP MAN",
+    year: "2008",
+    tag: "classic"
+  },
+  {
+    id: "f_2338",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110237/scoopcast_frames/The_Cook_The_Thief_His_Wife_and_Her_Lover_1989.jpg",
+    answer: "THE COOK, THE THIEF, HIS WIFE & HER LOVER",
+    year: "1989",
+    tag: "classic"
+  },
+  {
+    id: "f_2339",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597387/scoopcast_frames/The_Last_Stand_2013.jpg",
+    answer: "THE LAST STAND",
+    year: "2013",
+    tag: "classic"
+  },
+  {
+    id: "f_2340",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110238/scoopcast_frames/The_Blob_1988.jpg",
+    answer: "THE BLOB",
+    year: "1988",
+    tag: "classic"
+  },
+  {
+    id: "f_2341",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110239/scoopcast_frames/Millennium_Mambo_2001.jpg",
+    answer: "MILLENNIUM MAMBO",
+    year: "2001",
+    tag: "classic"
+  },
+  {
+    id: "f_2342",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588931/scoopcast_frames/One_False_Move_1991.jpg",
+    answer: "ONE FALSE MOVE",
+    year: "1991",
+    tag: "classic"
+  },
+  {
+    id: "f_2343",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597448/scoopcast_frames/Impetigore_2019.jpg",
+    answer: "IMPETIGORE",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2344",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598528/scoopcast_frames/The_Beast_2023_2023.jpg",
+    answer: "THE BEAST (2023)",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2345",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598105/scoopcast_frames/Hellraiser_Inferno_2000.jpg",
+    answer: "HELLRAISER: INFERNO",
+    year: "2000",
+    tag: "classic"
+  },
+  {
+    id: "f_2346",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597634/scoopcast_frames/Passages_2023.jpg",
+    answer: "PASSAGES",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2347",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110247/scoopcast_frames/Men_In_Black_1997.jpg",
+    answer: "MEN IN BLACK",
+    year: "1997",
+    tag: "classic"
+  },
+  {
+    id: "f_2348",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597355/scoopcast_frames/Razorback_1984.jpg",
+    answer: "RAZORBACK",
+    year: "1984",
+    tag: "classic"
+  },
+  {
+    id: "f_2349",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589417/scoopcast_frames/National_Anthem_2023.jpg",
+    answer: "NATIONAL ANTHEM",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2350",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597996/scoopcast_frames/West_Side_Story_2021_2021.jpg",
+    answer: "WEST SIDE STORY (2021)",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2351",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110251/scoopcast_frames/Insidious_The_Red_Door_2023.jpg",
+    answer: "INSIDIOUS: THE RED DOOR",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2352",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110252/scoopcast_frames/Shin_Kamen_Rider_2023.jpg",
+    answer: "SHIN KAMEN RIDER",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2353",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110252/scoopcast_frames/Inside_The_Yellow_Cocoon_Shell_2023.jpg",
+    answer: "INSIDE THE YELLOW COCOON SHELL",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2354",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589018/scoopcast_frames/Robot_Dreams_2023.jpg",
+    answer: "ROBOT DREAMS",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2355",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110256/scoopcast_frames/Insidious_Chapter_3_2015.jpg",
+    answer: "INSIDIOUS: CHAPTER 3",
+    year: "2015",
+    tag: "classic"
+  },
+  {
+    id: "f_2356",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110256/scoopcast_frames/Days_of_Thunder_1990.jpg",
+    answer: "DAYS OF THUNDER",
+    year: "1990",
+    tag: "classic"
+  },
+  {
+    id: "f_2357",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110257/scoopcast_frames/Dead_Reckoning_1946.jpg",
+    answer: "DEAD RECKONING",
+    year: "1946",
+    tag: "classic"
+  },
+  {
+    id: "f_2358",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587944/scoopcast_frames/Divinity_2023.jpg",
+    answer: "DIVINITY",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2359",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110259/scoopcast_frames/Live_By_Night_2016.jpg",
+    answer: "LIVE BY NIGHT",
+    year: "2016",
+    tag: "classic"
+  },
+  {
+    id: "f_2360",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597377/scoopcast_frames/The_Outsiders_1983.jpg",
+    answer: "THE OUTSIDERS",
+    year: "1983",
+    tag: "classic"
+  },
+  {
+    id: "f_2361",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110267/scoopcast_frames/The_Red_Balloon_1956.jpg",
+    answer: "THE RED BALLOON",
+    year: "1956",
+    tag: "classic"
+  },
+  {
+    id: "f_2362",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598159/scoopcast_frames/Orlando_My_Political_Biography_2023.jpg",
+    answer: "ORLANDO: MY POLITICAL BIOGRAPHY",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2363",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110268/scoopcast_frames/Peeping_Tom_1960.jpg",
+    answer: "PEEPING TOM",
+    year: "1960",
+    tag: "classic"
+  },
+  {
+    id: "f_2364",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589362/scoopcast_frames/Monster_2023.jpg",
+    answer: "MONSTER",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2365",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597808/scoopcast_frames/Society_of_the_Snow_2023.jpg",
+    answer: "SOCIETY OF THE SNOW",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2366",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110273/scoopcast_frames/Perfect_Days_2023.jpg",
+    answer: "PERFECT DAYS",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2367",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598285/scoopcast_frames/Under_The_Light_2023.jpg",
+    answer: "UNDER THE LIGHT",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2368",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110275/scoopcast_frames/Until_The_End_Of_The_World_1991.jpg",
+    answer: "UNTIL THE END OF THE WORLD",
+    year: "1991",
+    tag: "classic"
+  },
+  {
+    id: "f_2369",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589172/scoopcast_frames/Copshop_2021.jpg",
+    answer: "COPSHOP",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2370",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588191/scoopcast_frames/White_Noise_2022.jpg",
+    answer: "WHITE NOISE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2371",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587641/scoopcast_frames/A_Matter_of_Life_and_Death_1946.jpg",
+    answer: "A MATTER OF LIFE AND DEATH",
+    year: "1946",
+    tag: "classic"
+  },
+  {
+    id: "f_2372",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110279/scoopcast_frames/The_Witches_1990.jpg",
+    answer: "THE WITCHES",
+    year: "1990",
+    tag: "classic"
+  },
+  {
+    id: "f_2373",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598460/scoopcast_frames/The_Purple_Plain_1954.jpg",
+    answer: "THE PURPLE PLAIN",
+    year: "1954",
+    tag: "classic"
+  },
+  {
+    id: "f_2374",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588879/scoopcast_frames/Random_Acts_of_Violence_2019.jpg",
+    answer: "RANDOM ACTS OF VIOLENCE",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2375",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110284/scoopcast_frames/Gun_Crazy_1950.jpg",
+    answer: "GUN CRAZY",
+    year: "1950",
+    tag: "classic"
+  },
+  {
+    id: "f_2376",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598285/scoopcast_frames/The_Housemaid_2010_2010.jpg",
+    answer: "THE HOUSEMAID (2010)",
+    year: "2010",
+    tag: "classic"
+  },
+  {
+    id: "f_2377",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598774/scoopcast_frames/The_Music_Room_1958.jpg",
+    answer: "THE MUSIC ROOM",
+    year: "1958",
+    tag: "classic"
+  },
+  {
+    id: "f_2378",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110286/scoopcast_frames/Panique_1946.jpg",
+    answer: "PANIQUE",
+    year: "1946",
+    tag: "classic"
+  },
+  {
+    id: "f_2379",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110287/scoopcast_frames/Tokyo_Godfathers_2003.jpg",
+    answer: "TOKYO GODFATHERS",
+    year: "2003",
+    tag: "classic"
+  },
+  {
+    id: "f_2380",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110288/scoopcast_frames/France_2021.jpg",
+    answer: "FRANCE",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2381",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110290/scoopcast_frames/Born_On_The_Fourth_of_July_1989.jpg",
+    answer: "BORN ON THE FOURTH OF JULY",
+    year: "1989",
+    tag: "classic"
+  },
+  {
+    id: "f_2382",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110291/scoopcast_frames/The_Last_of_Sheila_1973.jpg",
+    answer: "THE LAST OF SHEILA",
+    year: "1973",
+    tag: "classic"
+  },
+  {
+    id: "f_2383",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110291/scoopcast_frames/The_Golem_1920.jpg",
+    answer: "THE GOLEM",
+    year: "1920",
+    tag: "classic"
+  },
+  {
+    id: "f_2384",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110292/scoopcast_frames/Silver_Haze_2023.jpg",
+    answer: "SILVER HAZE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2385",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598901/scoopcast_frames/Die_Another_Day_2002.jpg",
+    answer: "DIE ANOTHER DAY",
+    year: "2002",
+    tag: "classic"
+  },
+  {
+    id: "f_2386",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598359/scoopcast_frames/Black_Bag_2025.jpg",
+    answer: "BLACK BAG",
+    year: "2025",
+    tag: "new"
+  },
+  {
+    id: "f_2387",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110295/scoopcast_frames/The_Spy_Who_Loved_Me_1977.jpg",
+    answer: "THE SPY WHO LOVED ME",
+    year: "1977",
+    tag: "classic"
+  },
+  {
+    id: "f_2388",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110296/scoopcast_frames/Red_Sorghum_1988.jpg",
+    answer: "RED SORGHUM",
+    year: "1988",
+    tag: "classic"
+  },
+  {
+    id: "f_2389",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599004/scoopcast_frames/Sanctuary_2022.jpg",
+    answer: "SANCTUARY",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2390",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598297/scoopcast_frames/Daliland_2022.jpg",
+    answer: "DALILAND",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2391",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599011/scoopcast_frames/Skinamarink_2022.jpg",
+    answer: "SKINAMARINK",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2392",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597652/scoopcast_frames/Once_Upon_a_Time_in_China_1991.jpg",
+    answer: "ONCE UPON A TIME IN CHINA",
+    year: "1991",
+    tag: "classic"
+  },
+  {
+    id: "f_2393",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110300/scoopcast_frames/Fright_Night_2011_2011.jpg",
+    answer: "FRIGHT NIGHT (2011)",
+    year: "2011",
+    tag: "classic"
+  },
+  {
+    id: "f_2394",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587746/scoopcast_frames/A_White_White_Day_2019.jpg",
+    answer: "A WHITE, WHITE DAY",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2395",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589440/scoopcast_frames/Amores_Perros_2000.jpg",
+    answer: "AMORES PERROS",
+    year: "2000",
+    tag: "classic"
+  },
+  {
+    id: "f_2396",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598520/scoopcast_frames/Boys_Go_To_Jupiter_2024.jpg",
+    answer: "BOYS GO TO JUPITER",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2397",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598775/scoopcast_frames/Doctor_X_1932.jpg",
+    answer: "DOCTOR X",
+    year: "1932",
+    tag: "classic"
+  },
+  {
+    id: "f_2398",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110309/scoopcast_frames/Fantastic_Planet_1973.jpg",
+    answer: "FANTASTIC PLANET",
+    year: "1973",
+    tag: "classic"
+  },
+  {
+    id: "f_2399",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110309/scoopcast_frames/Sick_of_Myself_2022.jpg",
+    answer: "SICK OF MYSELF",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2400",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588011/scoopcast_frames/The_Coward_1965.jpg",
+    answer: "THE COWARD",
+    year: "1965",
+    tag: "classic"
+  },
+  {
+    id: "f_2401",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110311/scoopcast_frames/Compa%C3%B1eros_1970.jpg",
+    answer: "COMPAÑEROS",
+    year: "1970",
+    tag: "classic"
+  },
+  {
+    id: "f_2402",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110315/scoopcast_frames/The_Host_2006.jpg",
+    answer: "THE HOST",
+    year: "2006",
+    tag: "classic"
+  },
+  {
+    id: "f_2403",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110315/scoopcast_frames/Pumpkinhead_1988.jpg",
+    answer: "PUMPKINHEAD",
+    year: "1988",
+    tag: "classic"
+  },
+  {
+    id: "f_2404",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110316/scoopcast_frames/Sans_Soleil_1983.jpg",
+    answer: "SANS SOLEIL",
+    year: "1983",
+    tag: "classic"
+  },
+  {
+    id: "f_2405",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110316/scoopcast_frames/The_Human_Condition_III_A_Soldiers_Prayer_1961.jpg",
+    answer: "THE HUMAN CONDITION III: A SOLDIER'S PRAYER",
+    year: "1961",
+    tag: "classic"
+  },
+  {
+    id: "f_2406",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589145/scoopcast_frames/Straight_Time_1978.jpg",
+    answer: "STRAIGHT TIME",
+    year: "1978",
+    tag: "classic"
+  },
+  {
+    id: "f_2407",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589418/scoopcast_frames/Evil_Does_Not_Exist_2023.jpg",
+    answer: "EVIL DOES NOT EXIST",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2408",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110321/scoopcast_frames/The_Touch_1971.jpg",
+    answer: "THE TOUCH",
+    year: "1971",
+    tag: "classic"
+  },
+  {
+    id: "f_2409",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110324/scoopcast_frames/Fahrenheit_451_2018_2018.jpg",
+    answer: "FAHRENHEIT 451 (2018)",
+    year: "2018",
+    tag: "classic"
+  },
+  {
+    id: "f_2410",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110325/scoopcast_frames/Hell_Hole_2024.jpg",
+    answer: "HELL HOLE",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2411",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587646/scoopcast_frames/Kinds_of_Kindness_2024.jpg",
+    answer: "KINDS OF KINDNESS",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2412",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110325/scoopcast_frames/All_The_Colours_Of_The_Dark_1972.jpg",
+    answer: "ALL THE COLOURS OF THE DARK",
+    year: "1972",
+    tag: "classic"
+  },
+  {
+    id: "f_2413",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110326/scoopcast_frames/The_Many_Saints_of_Newark_2021.jpg",
+    answer: "THE MANY SAINTS OF NEWARK",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2414",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598409/scoopcast_frames/All_Of_Us_Strangers_2023.jpg",
+    answer: "ALL OF US STRANGERS",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2415",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110330/scoopcast_frames/Balloon_2019.jpg",
+    answer: "BALLOON",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2416",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110331/scoopcast_frames/Them_1954.jpg",
+    answer: "THEM!",
+    year: "1954",
+    tag: "classic"
+  },
+  {
+    id: "f_2417",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597468/scoopcast_frames/Mangrove_2020.jpg",
+    answer: "MANGROVE",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2418",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110333/scoopcast_frames/Unfaithful_2002.jpg",
+    answer: "UNFAITHFUL",
+    year: "2002",
+    tag: "classic"
+  },
+  {
+    id: "f_2419",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110336/scoopcast_frames/The_Human_Condition_II_Road_to_Eternity_1959.jpg",
+    answer: "THE HUMAN CONDITION II: ROAD TO ETERNITY",
+    year: "1959",
+    tag: "classic"
+  },
+  {
+    id: "f_2420",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110336/scoopcast_frames/Legend_1985.jpg",
+    answer: "LEGEND",
+    year: "1985",
+    tag: "classic"
+  },
+  {
+    id: "f_2421",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110337/scoopcast_frames/All_You_Need_Is_Death_2023.jpg",
+    answer: "ALL YOU NEED IS DEATH",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2422",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110339/scoopcast_frames/Space_Sweepers_2021.jpg",
+    answer: "SPACE SWEEPERS",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2423",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588810/scoopcast_frames/House_By_The_River_1950.jpg",
+    answer: "HOUSE BY THE RIVER",
+    year: "1950",
+    tag: "classic"
+  },
+  {
+    id: "f_2424",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598719/scoopcast_frames/Scrapper_2023.jpg",
+    answer: "SCRAPPER",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2425",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110342/scoopcast_frames/Unwelcome_2022.jpg",
+    answer: "UNWELCOME",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2426",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110343/scoopcast_frames/Nandor_Fodor_and_the_Talking_Mongoose_2023.jpg",
+    answer: "NANDOR FODOR AND THE TALKING MONGOOSE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2427",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110345/scoopcast_frames/Dracula_2025_Besson_2025.jpg",
+    answer: "DRACULA (2025) (BESSON)",
+    year: "2025",
+    tag: "new"
+  },
+  {
+    id: "f_2428",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589177/scoopcast_frames/Ikarie_XB_1_1963.jpg",
+    answer: "IKARIE XB 1",
+    year: "1963",
+    tag: "classic"
+  },
+  {
+    id: "f_2429",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589368/scoopcast_frames/For_Your_Eyes_Only_1981.jpg",
+    answer: "FOR YOUR EYES ONLY",
+    year: "1981",
+    tag: "classic"
+  },
+  {
+    id: "f_2430",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110349/scoopcast_frames/The_Woman_in_the_Window_2021.jpg",
+    answer: "THE WOMAN IN THE WINDOW",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2431",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110349/scoopcast_frames/Never_Look_Away_2018.jpg",
+    answer: "NEVER LOOK AWAY",
+    year: "2018",
+    tag: "classic"
+  },
+  {
+    id: "f_2432",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110350/scoopcast_frames/The_Blue_Caftan_2022.jpg",
+    answer: "THE BLUE CAFTAN",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2433",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110352/scoopcast_frames/Education_2020.jpg",
+    answer: "EDUCATION",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2434",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110352/scoopcast_frames/Mission_Impossible_Dead_Reckoning_Part_One_2023.jpg",
+    answer: "MISSION: IMPOSSIBLE - DEAD RECKONING PART ONE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2435",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110352/scoopcast_frames/Starred_Up_2013.jpg",
+    answer: "STARRED UP",
+    year: "2013",
+    tag: "classic"
+  },
+  {
+    id: "f_2436",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110354/scoopcast_frames/Dark_Water_2005_2005.jpg",
+    answer: "DARK WATER (2005)",
+    year: "2005",
+    tag: "classic"
+  },
+  {
+    id: "f_2437",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110355/scoopcast_frames/Red_Rooms_2023.jpg",
+    answer: "RED ROOMS",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2438",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597623/scoopcast_frames/The_Green_Knight_2021.jpg",
+    answer: "THE GREEN KNIGHT",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2439",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110355/scoopcast_frames/Vesper_2022.jpg",
+    answer: "VESPER",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2440",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597686/scoopcast_frames/After_Blue_2021.jpg",
+    answer: "AFTER BLUE",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2441",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597495/scoopcast_frames/A_Good_Year_2006.jpg",
+    answer: "A GOOD YEAR",
+    year: "2006",
+    tag: "classic"
+  },
+  {
+    id: "f_2442",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110359/scoopcast_frames/Rebel_Moon_Part_One_A_Child_of_Fire_2023.jpg",
+    answer: "REBEL MOON - PART ONE: A CHILD OF FIRE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2443",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589439/scoopcast_frames/Showing_Up_2022.jpg",
+    answer: "SHOWING UP",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2444",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598121/scoopcast_frames/Soft_Liquid_Center_2023.jpg",
+    answer: "SOFT LIQUID CENTER",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2445",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597631/scoopcast_frames/Hellraiser_Judgement_2018.jpg",
+    answer: "HELLRAISER: JUDGEMENT",
+    year: "2018",
+    tag: "classic"
+  },
+  {
+    id: "f_2446",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598829/scoopcast_frames/El_Cid_1961.jpg",
+    answer: "EL CID",
+    year: "1961",
+    tag: "classic"
+  },
+  {
+    id: "f_2447",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597888/scoopcast_frames/Black_Christmas_2006_2006.jpg",
+    answer: "BLACK CHRISTMAS (2006)",
+    year: "2006",
+    tag: "classic"
+  },
+  {
+    id: "f_2448",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589426/scoopcast_frames/Body_of_Lies_2008.jpg",
+    answer: "BODY OF LIES",
+    year: "2008",
+    tag: "classic"
+  },
+  {
+    id: "f_2449",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589485/scoopcast_frames/Sid_and_Nancy_1986.jpg",
+    answer: "SID AND NANCY",
+    year: "1986",
+    tag: "classic"
+  },
+  {
+    id: "f_2450",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598056/scoopcast_frames/Bones_and_All_2022.jpg",
+    answer: "BONES AND ALL",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2451",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597748/scoopcast_frames/Unlocked_2023.jpg",
+    answer: "UNLOCKED",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2452",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110367/scoopcast_frames/The_Lady_Vanishes_1938.jpg",
+    answer: "THE LADY VANISHES",
+    year: "1938",
+    tag: "classic"
+  },
+  {
+    id: "f_2453",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597822/scoopcast_frames/Bull_2021.jpg",
+    answer: "BULL",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2454",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598766/scoopcast_frames/Planet_of_the_Apes_1968_1968.jpg",
+    answer: "PLANET OF THE APES (1968)",
+    year: "1968",
+    tag: "classic"
+  },
+  {
+    id: "f_2455",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598691/scoopcast_frames/Baby_Its_You_1983.jpg",
+    answer: "BABY IT'S YOU",
+    year: "1983",
+    tag: "classic"
+  },
+  {
+    id: "f_2456",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597382/scoopcast_frames/Spontaneous_2020.jpg",
+    answer: "SPONTANEOUS",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2457",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589428/scoopcast_frames/Life_and_Nothing_More_1992.jpg",
+    answer: "LIFE, AND NOTHING MORE",
+    year: "1992",
+    tag: "classic"
+  },
+  {
+    id: "f_2458",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110374/scoopcast_frames/Breaker_Morant_1980.jpg",
+    answer: "BREAKER MORANT",
+    year: "1980",
+    tag: "classic"
+  },
+  {
+    id: "f_2459",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110375/scoopcast_frames/Speak_No_Evil_2022.jpg",
+    answer: "SPEAK NO EVIL",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2460",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110375/scoopcast_frames/Oceans_Twelve_2004.jpg",
+    answer: "OCEAN'S TWELVE",
+    year: "2004",
+    tag: "classic"
+  },
+  {
+    id: "f_2461",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110377/scoopcast_frames/Triple_Frontier_2019.jpg",
+    answer: "TRIPLE FRONTIER",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2462",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110378/scoopcast_frames/A_Man_Escaped_1956.jpg",
+    answer: "A MAN ESCAPED",
+    year: "1956",
+    tag: "classic"
+  },
+  {
+    id: "f_2463",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597996/scoopcast_frames/The_Uninvited_1944.jpg",
+    answer: "THE UNINVITED",
+    year: "1944",
+    tag: "classic"
+  },
+  {
+    id: "f_2464",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110382/scoopcast_frames/Visible_Secret_2001.jpg",
+    answer: "VISIBLE SECRET",
+    year: "2001",
+    tag: "classic"
+  },
+  {
+    id: "f_2465",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599017/scoopcast_frames/Cutie_Honey_2004.jpg",
+    answer: "CUTIE HONEY",
+    year: "2004",
+    tag: "classic"
+  },
+  {
+    id: "f_2466",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598515/scoopcast_frames/Memories_of_Murder_2003.jpg",
+    answer: "MEMORIES OF MURDER",
+    year: "2003",
+    tag: "classic"
+  },
+  {
+    id: "f_2467",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598470/scoopcast_frames/Grabbers_2012.jpg",
+    answer: "GRABBERS",
+    year: "2012",
+    tag: "classic"
+  },
+  {
+    id: "f_2468",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598128/scoopcast_frames/About_Dry_Grasses_2023.jpg",
+    answer: "ABOUT DRY GRASSES",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2469",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597764/scoopcast_frames/Punishment_Park_1971.jpg",
+    answer: "PUNISHMENT PARK",
+    year: "1971",
+    tag: "classic"
+  },
+  {
+    id: "f_2470",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110390/scoopcast_frames/George_Washington_2000.jpg",
+    answer: "GEORGE WASHINGTON",
+    year: "2000",
+    tag: "classic"
+  },
+  {
+    id: "f_2471",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598393/scoopcast_frames/Election_1999.jpg",
+    answer: "ELECTION",
+    year: "1999",
+    tag: "classic"
+  },
+  {
+    id: "f_2472",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110392/scoopcast_frames/Kiss_of_Death_1947.jpg",
+    answer: "KISS OF DEATH",
+    year: "1947",
+    tag: "classic"
+  },
+  {
+    id: "f_2473",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110393/scoopcast_frames/Hellraiser_Deader_2005.jpg",
+    answer: "HELLRAISER: DEADER",
+    year: "2005",
+    tag: "classic"
+  },
+  {
+    id: "f_2474",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598460/scoopcast_frames/Beatrice_Cenci_1969.jpg",
+    answer: "BEATRICE CENCI",
+    year: "1969",
+    tag: "classic"
+  },
+  {
+    id: "f_2475",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589470/scoopcast_frames/Three_Thousand_Years_of_Longing_2022.jpg",
+    answer: "THREE THOUSAND YEARS OF LONGING",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2476",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110397/scoopcast_frames/The_World_is_Not_Enough_1999.jpg",
+    answer: "THE WORLD IS NOT ENOUGH",
+    year: "1999",
+    tag: "classic"
+  },
+  {
+    id: "f_2477",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598838/scoopcast_frames/The_Old_Dark_House_1932.jpg",
+    answer: "THE OLD DARK HOUSE",
+    year: "1932",
+    tag: "classic"
+  },
+  {
+    id: "f_2478",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589482/scoopcast_frames/Ip_Man_3_2015.jpg",
+    answer: "IP MAN 3",
+    year: "2015",
+    tag: "classic"
+  },
+  {
+    id: "f_2479",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598173/scoopcast_frames/The_Manchurian_Candidate_1962_1962.jpg",
+    answer: "THE MANCHURIAN CANDIDATE (1962)",
+    year: "1962",
+    tag: "classic"
+  },
+  {
+    id: "f_2480",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597392/scoopcast_frames/Sky_Captain_and_the_World_of_Tomorrow_2004.jpg",
+    answer: "SKY CAPTAIN AND THE WORLD OF TOMORROW",
+    year: "2004",
+    tag: "classic"
+  },
+  {
+    id: "f_2481",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598116/scoopcast_frames/Pendas_Fen_1974.jpg",
+    answer: "PENDA'S FEN",
+    year: "1974",
+    tag: "classic"
+  },
+  {
+    id: "f_2482",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597798/scoopcast_frames/The_Taste_of_Things_2023.jpg",
+    answer: "THE TASTE OF THINGS",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2483",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110406/scoopcast_frames/Contact_1997.jpg",
+    answer: "CONTACT",
+    year: "1997",
+    tag: "classic"
+  },
+  {
+    id: "f_2484",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110407/scoopcast_frames/We_Are_Zombies_2023.jpg",
+    answer: "WE ARE ZOMBIES",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2485",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598890/scoopcast_frames/A_Tree_Grows_In_Brooklyn_1945.jpg",
+    answer: "A TREE GROWS IN BROOKLYN",
+    year: "1945",
+    tag: "classic"
+  },
+  {
+    id: "f_2486",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110411/scoopcast_frames/Dick_Tracy_1990.jpg",
+    answer: "DICK TRACY",
+    year: "1990",
+    tag: "classic"
+  },
+  {
+    id: "f_2487",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110412/scoopcast_frames/Stop_Making_Sense_1984.jpg",
+    answer: "STOP MAKING SENSE",
+    year: "1984",
+    tag: "classic"
+  },
+  {
+    id: "f_2488",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598825/scoopcast_frames/The_Last_Duel_2021.jpg",
+    answer: "THE LAST DUEL",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2489",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598174/scoopcast_frames/Die_My_Love_2025.jpg",
+    answer: "DIE MY LOVE",
+    year: "2025",
+    tag: "new"
+  },
+  {
+    id: "f_2490",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598708/scoopcast_frames/Conan_The_Destroyer_1984.jpg",
+    answer: "CONAN THE DESTROYER",
+    year: "1984",
+    tag: "classic"
+  },
+  {
+    id: "f_2491",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110416/scoopcast_frames/Long_Shot_2019.jpg",
+    answer: "LONG SHOT",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2492",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110416/scoopcast_frames/The_Great_Gatsby_2013_2013.jpg",
+    answer: "THE GREAT GATSBY (2013)",
+    year: "2013",
+    tag: "classic"
+  },
+  {
+    id: "f_2493",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110417/scoopcast_frames/Celeste_2018.jpg",
+    answer: "CELESTE",
+    year: "2018",
+    tag: "classic"
+  },
+  {
+    id: "f_2494",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110418/scoopcast_frames/It_Chapter_Two_2019.jpg",
+    answer: "IT CHAPTER TWO",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2495",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110418/scoopcast_frames/Anatomy_of_a_Murder_1959.jpg",
+    answer: "ANATOMY OF A MURDER",
+    year: "1959",
+    tag: "classic"
+  },
+  {
+    id: "f_2496",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110420/scoopcast_frames/3_Iron_2004.jpg",
+    answer: "3-IRON",
+    year: "2004",
+    tag: "classic"
+  },
+  {
+    id: "f_2497",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110420/scoopcast_frames/The_Heroic_Trio_1993.jpg",
+    answer: "THE HEROIC TRIO",
+    year: "1993",
+    tag: "classic"
+  },
+  {
+    id: "f_2498",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110421/scoopcast_frames/On_The_Silver_Globe_1988.jpg",
+    answer: "ON THE SILVER GLOBE",
+    year: "1988",
+    tag: "classic"
+  },
+  {
+    id: "f_2499",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597974/scoopcast_frames/Blue_Jean_2022.jpg",
+    answer: "BLUE JEAN",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2500",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597793/scoopcast_frames/The_Electrical_Life_of_Louis_Wain_2021.jpg",
+    answer: "THE ELECTRICAL LIFE OF LOUIS WAIN",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2501",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588254/scoopcast_frames/Australia_2008.jpg",
+    answer: "AUSTRALIA",
+    year: "2008",
+    tag: "classic"
+  },
+  {
+    id: "f_2502",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110424/scoopcast_frames/Dont_Breathe_2_2021.jpg",
+    answer: "DON'T BREATHE 2",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2503",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110424/scoopcast_frames/Kaboom_2010.jpg",
+    answer: "KABOOM",
+    year: "2010",
+    tag: "classic"
+  },
+  {
+    id: "f_2504",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597754/scoopcast_frames/Goldfinger_1964.jpg",
+    answer: "GOLDFINGER",
+    year: "1964",
+    tag: "classic"
+  },
+  {
+    id: "f_2505",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110426/scoopcast_frames/Do_Revenge_2022.jpg",
+    answer: "DO REVENGE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2506",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110427/scoopcast_frames/Medium_Cool_1969.jpg",
+    answer: "MEDIUM COOL",
+    year: "1969",
+    tag: "classic"
+  },
+  {
+    id: "f_2507",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598829/scoopcast_frames/In_Time_2011.jpg",
+    answer: "IN TIME",
+    year: "2011",
+    tag: "classic"
+  },
+  {
+    id: "f_2508",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598818/scoopcast_frames/Rose_Plays_Julie_2019.jpg",
+    answer: "ROSE PLAYS JULIE",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2509",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599013/scoopcast_frames/Basket_Case_1982.jpg",
+    answer: "BASKET CASE",
+    year: "1982",
+    tag: "classic"
+  },
+  {
+    id: "f_2510",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589435/scoopcast_frames/Mami_Wata_2023.jpg",
+    answer: "MAMI WATA",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2511",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599068/scoopcast_frames/Joint_Security_Area_2000.jpg",
+    answer: "JOINT SECURITY AREA",
+    year: "2000",
+    tag: "classic"
+  },
+  {
+    id: "f_2512",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110434/scoopcast_frames/Cure_1997.jpg",
+    answer: "CURE",
+    year: "1997",
+    tag: "classic"
+  },
+  {
+    id: "f_2513",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110434/scoopcast_frames/Black_Tight_Killers_1966.jpg",
+    answer: "BLACK TIGHT KILLERS",
+    year: "1966",
+    tag: "classic"
+  },
+  {
+    id: "f_2514",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110435/scoopcast_frames/Blindfire_2020.jpg",
+    answer: "BLINDFIRE",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2515",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110437/scoopcast_frames/Kin_dza_dza_1986.jpg",
+    answer: "KIN-DZA-DZA!",
+    year: "1986",
+    tag: "classic"
+  },
+  {
+    id: "f_2516",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110438/scoopcast_frames/Godzilla_Raids_Again_1955.jpg",
+    answer: "GODZILLA RAIDS AGAIN",
+    year: "1955",
+    tag: "classic"
+  },
+  {
+    id: "f_2517",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589083/scoopcast_frames/Gasoline_Rainbow_2023.jpg",
+    answer: "GASOLINE RAINBOW",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2518",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589481/scoopcast_frames/American_Fiction_2023.jpg",
+    answer: "AMERICAN FICTION",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2519",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110442/scoopcast_frames/Highlander_1986.jpg",
+    answer: "HIGHLANDER",
+    year: "1986",
+    tag: "classic"
+  },
+  {
+    id: "f_2520",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587947/scoopcast_frames/Alien_Romulus_2024.jpg",
+    answer: "ALIEN: ROMULUS",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2521",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598108/scoopcast_frames/Once_A_Thief_1991.jpg",
+    answer: "ONCE A THIEF",
+    year: "1991",
+    tag: "classic"
+  },
+  {
+    id: "f_2522",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110445/scoopcast_frames/Anatomy_of_a_Fall_2023.jpg",
+    answer: "ANATOMY OF A FALL",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2523",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110447/scoopcast_frames/Burst_City_1982.jpg",
+    answer: "BURST CITY",
+    year: "1982",
+    tag: "classic"
+  },
+  {
+    id: "f_2524",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110448/scoopcast_frames/The_Phantom_Carriage_1921.jpg",
+    answer: "THE PHANTOM CARRIAGE",
+    year: "1921",
+    tag: "classic"
+  },
+  {
+    id: "f_2525",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110450/scoopcast_frames/Hellraiser_Hellseeker_2002.jpg",
+    answer: "HELLRAISER: HELLSEEKER",
+    year: "2002",
+    tag: "classic"
+  },
+  {
+    id: "f_2526",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110452/scoopcast_frames/Westworld_1973.jpg",
+    answer: "WESTWORLD",
+    year: "1973",
+    tag: "classic"
+  },
+  {
+    id: "f_2527",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589147/scoopcast_frames/Key_Largo_1948.jpg",
+    answer: "KEY LARGO",
+    year: "1948",
+    tag: "classic"
+  },
+  {
+    id: "f_2528",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589386/scoopcast_frames/Maggie_Moores_2023.jpg",
+    answer: "MAGGIE MOORE(S)",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2529",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110453/scoopcast_frames/Azrael_2024.jpg",
+    answer: "AZRAEL",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2530",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597993/scoopcast_frames/Leave_Her_To_Heaven_1945.jpg",
+    answer: "LEAVE HER TO HEAVEN",
+    year: "1945",
+    tag: "classic"
+  },
+  {
+    id: "f_2531",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110457/scoopcast_frames/Dillinger_is_Dead_1969.jpg",
+    answer: "DILLINGER IS DEAD",
+    year: "1969",
+    tag: "classic"
+  },
+  {
+    id: "f_2532",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110458/scoopcast_frames/You_Wont_Be_Alone_2022.jpg",
+    answer: "YOU WON'T BE ALONE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2533",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598772/scoopcast_frames/After_Yang_2021.jpg",
+    answer: "AFTER YANG",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2534",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588805/scoopcast_frames/All_Dirt_Roads_Taste_of_Salt_2023.jpg",
+    answer: "ALL DIRT ROADS TASTE OF SALT",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2535",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110461/scoopcast_frames/The_Taking_of_Pelham_123_2009_2009.jpg",
+    answer: "THE TAKING OF PELHAM 123 (2009)",
+    year: "2009",
+    tag: "classic"
+  },
+  {
+    id: "f_2536",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597693/scoopcast_frames/Dogman_2018.jpg",
+    answer: "DOGMAN",
+    year: "2018",
+    tag: "classic"
+  },
+  {
+    id: "f_2537",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588005/scoopcast_frames/Brooklyn_45_2023.jpg",
+    answer: "BROOKLYN 45",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2538",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110465/scoopcast_frames/Fallen_Leaves_2023.jpg",
+    answer: "FALLEN LEAVES",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2539",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588187/scoopcast_frames/The_Incident_1967.jpg",
+    answer: "THE INCIDENT",
+    year: "1967",
+    tag: "classic"
+  },
+  {
+    id: "f_2540",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599072/scoopcast_frames/Destroy_All_Neighbours_2024.jpg",
+    answer: "DESTROY ALL NEIGHBOURS",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2541",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110470/scoopcast_frames/In_Which_We_Serve_1942.jpg",
+    answer: "IN WHICH WE SERVE",
+    year: "1942",
+    tag: "classic"
+  },
+  {
+    id: "f_2542",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110471/scoopcast_frames/Reds_1981.jpg",
+    answer: "REDS",
+    year: "1981",
+    tag: "classic"
+  },
+  {
+    id: "f_2543",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110471/scoopcast_frames/Kuroneko_1968.jpg",
+    answer: "KURONEKO",
+    year: "1968",
+    tag: "classic"
+  },
+  {
+    id: "f_2544",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110472/scoopcast_frames/The_Munsters_2022.jpg",
+    answer: "THE MUNSTERS",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2545",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110473/scoopcast_frames/The_Feast_2021.jpg",
+    answer: "THE FEAST",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2546",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110474/scoopcast_frames/The_Swimming_Pool_1969.jpg",
+    answer: "THE SWIMMING POOL",
+    year: "1969",
+    tag: "classic"
+  },
+  {
+    id: "f_2547",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597755/scoopcast_frames/The_Bad_and_the_Beautiful_1952.jpg",
+    answer: "THE BAD AND THE BEAUTIFUL",
+    year: "1952",
+    tag: "classic"
+  },
+  {
+    id: "f_2548",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110475/scoopcast_frames/The_Dark_Crystal_1982.jpg",
+    answer: "THE DARK CRYSTAL",
+    year: "1982",
+    tag: "classic"
+  },
+  {
+    id: "f_2549",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589327/scoopcast_frames/Top_Gun_Maverick_2022.jpg",
+    answer: "TOP GUN: MAVERICK",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2550",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597629/scoopcast_frames/Battle_Beyond_the_Stars_1980.jpg",
+    answer: "BATTLE BEYOND THE STARS",
+    year: "1980",
+    tag: "classic"
+  },
+  {
+    id: "f_2551",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110478/scoopcast_frames/This_Much_I_Know_To_Be_True_2022.jpg",
+    answer: "THIS MUCH I KNOW TO BE TRUE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2552",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597679/scoopcast_frames/Carmen_From_Kawachi_1966.jpg",
+    answer: "CARMEN FROM KAWACHI",
+    year: "1966",
+    tag: "classic"
+  },
+  {
+    id: "f_2553",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589293/scoopcast_frames/Mouchette_1967.jpg",
+    answer: "MOUCHETTE",
+    year: "1967",
+    tag: "classic"
+  },
+  {
+    id: "f_2554",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110482/scoopcast_frames/Phantom_Lady_1944.jpg",
+    answer: "PHANTOM LADY",
+    year: "1944",
+    tag: "classic"
+  },
+  {
+    id: "f_2555",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110483/scoopcast_frames/Happers_Comet_2022.jpg",
+    answer: "HAPPER'S COMET",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2556",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598182/scoopcast_frames/Enys_Men_2022.jpg",
+    answer: "ENYS MEN",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2557",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110486/scoopcast_frames/The_Third_Part_of_the_Night_1971.jpg",
+    answer: "THE THIRD PART OF THE NIGHT",
+    year: "1971",
+    tag: "classic"
+  },
+  {
+    id: "f_2558",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110493/scoopcast_frames/Kingdom_of_Heaven_2005.jpg",
+    answer: "KINGDOM OF HEAVEN",
+    year: "2005",
+    tag: "classic"
+  },
+  {
+    id: "f_2559",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110495/scoopcast_frames/Of_An_Age_2022.jpg",
+    answer: "OF AN AGE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2560",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597675/scoopcast_frames/The_Swan_2023.jpg",
+    answer: "THE SWAN",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2561",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110496/scoopcast_frames/Death_Walks_On_High_Heels_1971.jpg",
+    answer: "DEATH WALKS ON HIGH HEELS",
+    year: "1971",
+    tag: "classic"
+  },
+  {
+    id: "f_2562",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110501/scoopcast_frames/Snowbound_2017.jpg",
+    answer: "SNOWBOUND",
+    year: "2017",
+    tag: "classic"
+  },
+  {
+    id: "f_2563",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110502/scoopcast_frames/Halloween_Ends_2022.jpg",
+    answer: "HALLOWEEN ENDS",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2564",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110502/scoopcast_frames/Shanghai_Triad_1995.jpg",
+    answer: "SHANGHAI TRIAD",
+    year: "1995",
+    tag: "classic"
+  },
+  {
+    id: "f_2565",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110504/scoopcast_frames/The_Substance_2024.jpg",
+    answer: "THE SUBSTANCE",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2566",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110506/scoopcast_frames/Twixt_2011.jpg",
+    answer: "TWIXT",
+    year: "2011",
+    tag: "classic"
+  },
+  {
+    id: "f_2567",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598131/scoopcast_frames/House_of_Wax_2005.jpg",
+    answer: "HOUSE OF WAX",
+    year: "2005",
+    tag: "classic"
+  },
+  {
+    id: "f_2568",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598188/scoopcast_frames/The_Novelists_Film_2022.jpg",
+    answer: "THE NOVELIST'S FILM",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2569",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598286/scoopcast_frames/Luce_2019.jpg",
+    answer: "LUCE",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2570",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110512/scoopcast_frames/Crazy_About_Her_2021.jpg",
+    answer: "CRAZY ABOUT HER",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2571",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110513/scoopcast_frames/One_Battle_After_Another_2025.jpg",
+    answer: "ONE BATTLE AFTER ANOTHER",
+    year: "2025",
+    tag: "new"
+  },
+  {
+    id: "f_2572",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598763/scoopcast_frames/The_Quiet_Girl_2022.jpg",
+    answer: "THE QUIET GIRL",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2573",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110516/scoopcast_frames/Candyman_2021_2021.jpg",
+    answer: "CANDYMAN (2021)",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2574",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110531/scoopcast_frames/Dellamorte_Dellamore_1994.jpg",
+    answer: "DELLAMORTE DELLAMORE",
+    year: "1994",
+    tag: "classic"
+  },
+  {
+    id: "f_2575",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110533/scoopcast_frames/A_Dark_Song_2016.jpg",
+    answer: "A DARK SONG",
+    year: "2016",
+    tag: "classic"
+  },
+  {
+    id: "f_2576",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110534/scoopcast_frames/In_Front_Of_Your_Face_2021.jpg",
+    answer: "IN FRONT OF YOUR FACE",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2577",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110534/scoopcast_frames/Anything_For_Jackson_2020.jpg",
+    answer: "ANYTHING FOR JACKSON",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2578",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110535/scoopcast_frames/Wildling_2018.jpg",
+    answer: "WILDLING",
+    year: "2018",
+    tag: "classic"
+  },
+  {
+    id: "f_2579",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597885/scoopcast_frames/The_Tale_of_Princess_Kaguya_2013.jpg",
+    answer: "THE TALE OF PRINCESS KAGUYA",
+    year: "2013",
+    tag: "classic"
+  },
+  {
+    id: "f_2580",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598480/scoopcast_frames/Shin_Godzilla_2016.jpg",
+    answer: "SHIN GODZILLA",
+    year: "2016",
+    tag: "classic"
+  },
+  {
+    id: "f_2581",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587886/scoopcast_frames/Patton_1970.jpg",
+    answer: "PATTON",
+    year: "1970",
+    tag: "classic"
+  },
+  {
+    id: "f_2582",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110539/scoopcast_frames/Song_of_the_Sea_2014.jpg",
+    answer: "SONG OF THE SEA",
+    year: "2014",
+    tag: "classic"
+  },
+  {
+    id: "f_2583",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110540/scoopcast_frames/Le_Plaisir_1952.jpg",
+    answer: "LE PLAISIR",
+    year: "1952",
+    tag: "classic"
+  },
+  {
+    id: "f_2584",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110541/scoopcast_frames/The_Wages_of_Fear_1953.jpg",
+    answer: "THE WAGES OF FEAR",
+    year: "1953",
+    tag: "classic"
+  },
+  {
+    id: "f_2585",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110541/scoopcast_frames/The_Fabelmans_2022.jpg",
+    answer: "THE FABELMANS",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2586",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110542/scoopcast_frames/Past_Lives_2023.jpg",
+    answer: "PAST LIVES",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2587",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110544/scoopcast_frames/Criss_Cross_1949.jpg",
+    answer: "CRISS CROSS",
+    year: "1949",
+    tag: "classic"
+  },
+  {
+    id: "f_2588",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598480/scoopcast_frames/Deadly_Circuit_1983.jpg",
+    answer: "DEADLY CIRCUIT",
+    year: "1983",
+    tag: "classic"
+  },
+  {
+    id: "f_2589",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598231/scoopcast_frames/Water_Drops_on_Burning_Rocks_2000.jpg",
+    answer: "WATER DROPS ON BURNING ROCKS",
+    year: "2000",
+    tag: "classic"
+  },
+  {
+    id: "f_2590",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597450/scoopcast_frames/The_Motorcycle_Diaries_2004.jpg",
+    answer: "THE MOTORCYCLE DIARIES",
+    year: "2004",
+    tag: "classic"
+  },
+  {
+    id: "f_2591",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110549/scoopcast_frames/Persepolis_2007.jpg",
+    answer: "PERSEPOLIS",
+    year: "2007",
+    tag: "classic"
+  },
+  {
+    id: "f_2592",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589480/scoopcast_frames/Death_Sentence_2007.jpg",
+    answer: "DEATH SENTENCE",
+    year: "2007",
+    tag: "classic"
+  },
+  {
+    id: "f_2593",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598045/scoopcast_frames/Falling_2020.jpg",
+    answer: "FALLING",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2594",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110551/scoopcast_frames/Live_and_Let_Die_1973.jpg",
+    answer: "LIVE AND LET DIE",
+    year: "1973",
+    tag: "classic"
+  },
+  {
+    id: "f_2595",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597983/scoopcast_frames/Hard_Target_1993.jpg",
+    answer: "HARD TARGET",
+    year: "1993",
+    tag: "classic"
+  },
+  {
+    id: "f_2596",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110555/scoopcast_frames/Babysitter_2022.jpg",
+    answer: "BABYSITTER",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2597",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597357/scoopcast_frames/Empire_of_Light_2022.jpg",
+    answer: "EMPIRE OF LIGHT",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2598",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110556/scoopcast_frames/A_Different_Man_2026.jpg",
+    answer: "A DIFFERENT MAN",
+    year: "2026",
+    tag: "new"
+  },
+  {
+    id: "f_2599",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589426/scoopcast_frames/Typhoon_Club_1985.jpg",
+    answer: "TYPHOON CLUB",
+    year: "1985",
+    tag: "classic"
+  },
+  {
+    id: "f_2600",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110561/scoopcast_frames/Texas_Adios_1966.jpg",
+    answer: "TEXAS, ADIOS",
+    year: "1966",
+    tag: "classic"
+  },
+  {
+    id: "f_2601",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598122/scoopcast_frames/Insidious_2010.jpg",
+    answer: "INSIDIOUS",
+    year: "2010",
+    tag: "classic"
+  },
+  {
+    id: "f_2602",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110567/scoopcast_frames/Terrifier_2_2022.jpg",
+    answer: "TERRIFIER 2",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2603",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587656/scoopcast_frames/Eros_2004.jpg",
+    answer: "EROS",
+    year: "2004",
+    tag: "classic"
+  },
+  {
+    id: "f_2604",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110568/scoopcast_frames/Oddity_2024.jpg",
+    answer: "ODDITY",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2605",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110569/scoopcast_frames/The_Spiral_Staircase_1946.jpg",
+    answer: "THE SPIRAL STAIRCASE",
+    year: "1946",
+    tag: "classic"
+  },
+  {
+    id: "f_2606",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598337/scoopcast_frames/Addams_Family_Values_1993.jpg",
+    answer: "ADDAMS FAMILY VALUES",
+    year: "1993",
+    tag: "classic"
+  },
+  {
+    id: "f_2607",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110571/scoopcast_frames/Finding_Forrester_2000.jpg",
+    answer: "FINDING FORRESTER",
+    year: "2000",
+    tag: "classic"
+  },
+  {
+    id: "f_2608",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110573/scoopcast_frames/Joyland_2022.jpg",
+    answer: "JOYLAND",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2609",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110574/scoopcast_frames/The_Good_Nurse_2022.jpg",
+    answer: "THE GOOD NURSE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2610",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587750/scoopcast_frames/Shin_Ultraman_2022.jpg",
+    answer: "SHIN ULTRAMAN",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2611",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110577/scoopcast_frames/Creed_III_2023.jpg",
+    answer: "CREED III",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2612",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110578/scoopcast_frames/The_Sacrifice_Game_2023.jpg",
+    answer: "THE SACRIFICE GAME",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2613",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598341/scoopcast_frames/The_Green_Mile_1999.jpg",
+    answer: "THE GREEN MILE",
+    year: "1999",
+    tag: "classic"
+  },
+  {
+    id: "f_2614",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597924/scoopcast_frames/The_Nowhere_Inn_2020.jpg",
+    answer: "THE NOWHERE INN",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2615",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110581/scoopcast_frames/Strawberry_Mansion_2021.jpg",
+    answer: "STRAWBERRY MANSION",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2616",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110584/scoopcast_frames/Dogfight_1991.jpg",
+    answer: "DOGFIGHT",
+    year: "1991",
+    tag: "classic"
+  },
+  {
+    id: "f_2617",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110585/scoopcast_frames/The_Boy_and_The_Heron_2023.jpg",
+    answer: "THE BOY AND THE HERON",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2618",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110585/scoopcast_frames/Full_River_Red_2023.jpg",
+    answer: "FULL RIVER RED",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2619",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589021/scoopcast_frames/Flowers_of_Shanghai_1998.jpg",
+    answer: "FLOWERS OF SHANGHAI",
+    year: "1998",
+    tag: "classic"
+  },
+  {
+    id: "f_2620",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598645/scoopcast_frames/The_Monk_and_The_Gun_2023.jpg",
+    answer: "THE MONK AND THE GUN",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2621",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110590/scoopcast_frames/Village_of_the_Damned_1960.jpg",
+    answer: "VILLAGE OF THE DAMNED",
+    year: "1960",
+    tag: "classic"
+  },
+  {
+    id: "f_2622",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110591/scoopcast_frames/The_New_Boy_2023.jpg",
+    answer: "THE NEW BOY",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2623",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597933/scoopcast_frames/The_Appaloosa_1996.jpg",
+    answer: "THE APPALOOSA",
+    year: "1996",
+    tag: "classic"
+  },
+  {
+    id: "f_2624",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790587664/scoopcast_frames/Robin_Hood_1973_1973.jpg",
+    answer: "ROBIN HOOD (1973)",
+    year: "1973",
+    tag: "classic"
+  },
+  {
+    id: "f_2625",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110594/scoopcast_frames/Boston_Strangler_2023.jpg",
+    answer: "BOSTON STRANGLER",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2626",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598838/scoopcast_frames/Last_Summer_2023.jpg",
+    answer: "LAST SUMMER",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2627",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110595/scoopcast_frames/The_Amityville_Horror_1979.jpg",
+    answer: "THE AMITYVILLE HORROR",
+    year: "1979",
+    tag: "classic"
+  },
+  {
+    id: "f_2628",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110595/scoopcast_frames/The_Swimmer_1968.jpg",
+    answer: "THE SWIMMER",
+    year: "1968",
+    tag: "classic"
+  },
+  {
+    id: "f_2629",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598462/scoopcast_frames/The_Innocents_2021_2021.jpg",
+    answer: "THE INNOCENTS (2021)",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2630",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110599/scoopcast_frames/Speed_1994.jpg",
+    answer: "SPEED",
+    year: "1994",
+    tag: "classic"
+  },
+  {
+    id: "f_2631",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110601/scoopcast_frames/The_Empty_Man_2020.jpg",
+    answer: "THE EMPTY MAN",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2632",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598896/scoopcast_frames/Beauty_and_the_Beast_2014_2014.jpg",
+    answer: "BEAUTY AND THE BEAST (2014)",
+    year: "2014",
+    tag: "classic"
+  },
+  {
+    id: "f_2633",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598286/scoopcast_frames/Festen_1998.jpg",
+    answer: "FESTEN",
+    year: "1998",
+    tag: "classic"
+  },
+  {
+    id: "f_2634",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110604/scoopcast_frames/Seneca_On_The_Creation_Of_Earthquakes_2023.jpg",
+    answer: "SENECA: ON THE CREATION OF EARTHQUAKES",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2635",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790604927/scoopcast_frames/A_Tale_of_Winter_1992.jpg",
+    answer: "A TALE OF WINTER",
+    year: "1992",
+    tag: "classic"
+  },
+  {
+    id: "f_2636",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110605/scoopcast_frames/The_Silent_Twins_2022.jpg",
+    answer: "THE SILENT TWINS",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2637",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598408/scoopcast_frames/The_Exorcist_Believer_2023.jpg",
+    answer: "THE EXORCIST: BELIEVER",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2638",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597459/scoopcast_frames/Amsterdam_2022.jpg",
+    answer: "AMSTERDAM",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2639",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110609/scoopcast_frames/The_Eternal_Daughter_2022.jpg",
+    answer: "THE ETERNAL DAUGHTER",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2640",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598472/scoopcast_frames/Everything_Everywhere_All_At_Once_2022.jpg",
+    answer: "EVERYTHING EVERYWHERE ALL AT ONCE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2641",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110610/scoopcast_frames/Abuse_of_Weakness_2013.jpg",
+    answer: "ABUSE OF WEAKNESS",
+    year: "2013",
+    tag: "classic"
+  },
+  {
+    id: "f_2642",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598035/scoopcast_frames/Alienoid_2022.jpg",
+    answer: "ALIENOID",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2643",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110613/scoopcast_frames/True_Lies_1994.jpg",
+    answer: "TRUE LIES",
+    year: "1994",
+    tag: "classic"
+  },
+  {
+    id: "f_2644",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110613/scoopcast_frames/The_Mexican_2001.jpg",
+    answer: "THE MEXICAN",
+    year: "2001",
+    tag: "classic"
+  },
+  {
+    id: "f_2645",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110613/scoopcast_frames/Ma_Vie_En_Rose_1997.jpg",
+    answer: "MA VIE EN ROSE",
+    year: "1997",
+    tag: "classic"
+  },
+  {
+    id: "f_2646",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110614/scoopcast_frames/The_Colour_Purple_2023_2023.jpg",
+    answer: "THE COLOUR PURPLE (2023)",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2647",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110616/scoopcast_frames/Night_of_the_Blood_Monster_1970.jpg",
+    answer: "NIGHT OF THE BLOOD MONSTER",
+    year: "1970",
+    tag: "classic"
+  },
+  {
+    id: "f_2648",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110618/scoopcast_frames/Anna_and_the_Apocalypse_2017.jpg",
+    answer: "ANNA AND THE APOCALYPSE",
+    year: "2017",
+    tag: "classic"
+  },
+  {
+    id: "f_2649",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790599009/scoopcast_frames/Two_Lovers_2008.jpg",
+    answer: "TWO LOVERS",
+    year: "2008",
+    tag: "classic"
+  },
+  {
+    id: "f_2650",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598039/scoopcast_frames/No_One_Will_Save_You_2023.jpg",
+    answer: "NO ONE WILL SAVE YOU",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2651",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588959/scoopcast_frames/Demons_1985.jpg",
+    answer: "DEMONS",
+    year: "1985",
+    tag: "classic"
+  },
+  {
+    id: "f_2652",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110624/scoopcast_frames/Christmas_Bloody_Christmas_2022.jpg",
+    answer: "CHRISTMAS BLOODY CHRISTMAS",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2653",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110626/scoopcast_frames/The_Woman_King_2022.jpg",
+    answer: "THE WOMAN KING",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2654",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598346/scoopcast_frames/The_Ox_Bow_Incident_1942.jpg",
+    answer: "THE OX-BOW INCIDENT",
+    year: "1942",
+    tag: "classic"
+  },
+  {
+    id: "f_2655",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110629/scoopcast_frames/The_Killer_1989_1989.jpg",
+    answer: "THE KILLER (1989)",
+    year: "1989",
+    tag: "classic"
+  },
+  {
+    id: "f_2656",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598002/scoopcast_frames/The_Night_House_2020.jpg",
+    answer: "THE NIGHT HOUSE",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2657",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110630/scoopcast_frames/The_Holdovers_2023.jpg",
+    answer: "THE HOLDOVERS",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2658",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110632/scoopcast_frames/Test_Pattern_2019.jpg",
+    answer: "TEST PATTERN",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2659",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110633/scoopcast_frames/The_Iron_Claw_2023.jpg",
+    answer: "THE IRON CLAW",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2660",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110635/scoopcast_frames/The_Banshees_of_Inisherin_2022.jpg",
+    answer: "THE BANSHEES OF INISHERIN",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2661",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597733/scoopcast_frames/A_Star_Is_Born_1976_1976.jpg",
+    answer: "A STAR IS BORN (1976)",
+    year: "1976",
+    tag: "classic"
+  },
+  {
+    id: "f_2662",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110637/scoopcast_frames/The_Whale_2022.jpg",
+    answer: "THE WHALE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2663",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598109/scoopcast_frames/Hellraiser_Bloodline_1996.jpg",
+    answer: "HELLRAISER: BLOODLINE",
+    year: "1996",
+    tag: "classic"
+  },
+  {
+    id: "f_2664",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598107/scoopcast_frames/Master_of_the_House_1925.jpg",
+    answer: "MASTER OF THE HOUSE",
+    year: "1925",
+    tag: "classic"
+  },
+  {
+    id: "f_2665",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589318/scoopcast_frames/Life_Is_Sweet_1990.jpg",
+    answer: "LIFE IS SWEET",
+    year: "1990",
+    tag: "classic"
+  },
+  {
+    id: "f_2666",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110643/scoopcast_frames/The_Reckless_Moment_1949.jpg",
+    answer: "THE RECKLESS MOMENT",
+    year: "1949",
+    tag: "classic"
+  },
+  {
+    id: "f_2667",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110644/scoopcast_frames/A_Summers_Tale_1996.jpg",
+    answer: "A SUMMER'S TALE",
+    year: "1996",
+    tag: "classic"
+  },
+  {
+    id: "f_2668",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588052/scoopcast_frames/Out_of_the_Blue_1980.jpg",
+    answer: "OUT OF THE BLUE",
+    year: "1980",
+    tag: "classic"
+  },
+  {
+    id: "f_2669",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110649/scoopcast_frames/Last_Days_in_the_Desert_2015.jpg",
+    answer: "LAST DAYS IN THE DESERT",
+    year: "2015",
+    tag: "classic"
+  },
+  {
+    id: "f_2670",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110650/scoopcast_frames/Mandabi_1968.jpg",
+    answer: "MANDABI",
+    year: "1968",
+    tag: "classic"
+  },
+  {
+    id: "f_2671",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598764/scoopcast_frames/Decision_To_Leave_2022.jpg",
+    answer: "DECISION TO LEAVE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2672",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110651/scoopcast_frames/Io_Capitano_2023.jpg",
+    answer: "IO CAPITANO",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2673",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110653/scoopcast_frames/Wildcat_2023.jpg",
+    answer: "WILDCAT",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2674",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597636/scoopcast_frames/Night_Teeth_2021.jpg",
+    answer: "NIGHT TEETH",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2675",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598240/scoopcast_frames/Evil_Dead_Trap_2020.jpg",
+    answer: "EVIL DEAD TRAP",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2676",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589253/scoopcast_frames/The_Thin_Man_1934.jpg",
+    answer: "THE THIN MAN",
+    year: "1934",
+    tag: "classic"
+  },
+  {
+    id: "f_2677",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110658/scoopcast_frames/The_Invisible_Man_2020_2020.jpg",
+    answer: "THE INVISIBLE MAN (2020)",
+    year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_2678",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597633/scoopcast_frames/Talk_To_Me_2022.jpg",
+    answer: "TALK TO ME",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2679",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110660/scoopcast_frames/The_Grand_Duel_1972.jpg",
+    answer: "THE GRAND DUEL",
+    year: "1972",
+    tag: "classic"
+  },
+  {
+    id: "f_2680",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110662/scoopcast_frames/Shivers_1975.jpg",
+    answer: "SHIVERS",
+    year: "1975",
+    tag: "classic"
+  },
+  {
+    id: "f_2681",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110663/scoopcast_frames/A_Journey_to_the_Beginning_of_Time_1955.jpg",
+    answer: "A JOURNEY TO THE BEGINNING OF TIME",
+    year: "1955",
+    tag: "classic"
+  },
+  {
+    id: "f_2682",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598898/scoopcast_frames/Universal_Soldier_Regeneration_2009.jpg",
+    answer: "UNIVERSAL SOLDIER: REGENERATION",
+    year: "2009",
+    tag: "classic"
+  },
+  {
+    id: "f_2683",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110664/scoopcast_frames/Knock_at_the_Cabin_2023.jpg",
+    answer: "KNOCK AT THE CABIN",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2684",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597434/scoopcast_frames/The_Ugly_Stepsister_2025.jpg",
+    answer: "THE UGLY STEPSISTER",
+    year: "2025",
+    tag: "new"
+  },
+  {
+    id: "f_2685",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110668/scoopcast_frames/Godzilla_Minus_One_2023.jpg",
+    answer: "GODZILLA MINUS ONE",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2686",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110669/scoopcast_frames/Introduction_2021.jpg",
+    answer: "INTRODUCTION",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2687",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110669/scoopcast_frames/Chevalier_2015.jpg",
+    answer: "CHEVALIER",
+    year: "2015",
+    tag: "classic"
+  },
+  {
+    id: "f_2688",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110670/scoopcast_frames/Altered_States_1980.jpg",
+    answer: "ALTERED STATES",
+    year: "1980",
+    tag: "classic"
+  },
+  {
+    id: "f_2689",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110671/scoopcast_frames/Girlfight_2000.jpg",
+    answer: "GIRLFIGHT",
+    year: "2000",
+    tag: "classic"
+  },
+  {
+    id: "f_2690",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110672/scoopcast_frames/Hellraiser_III_Hell_on_Earth_1992.jpg",
+    answer: "HELLRAISER III: HELL ON EARTH",
+    year: "1992",
+    tag: "classic"
+  },
+  {
+    id: "f_2691",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598152/scoopcast_frames/The_Nameless_1999.jpg",
+    answer: "THE NAMELESS",
+    year: "1999",
+    tag: "classic"
+  },
+  {
+    id: "f_2692",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597404/scoopcast_frames/The_Divine_Fury_2019.jpg",
+    answer: "THE DIVINE FURY",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2693",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110676/scoopcast_frames/Bliss_2021_2021.jpg",
+    answer: "BLISS (2021)",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2694",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790589200/scoopcast_frames/The_Ruins_2008.jpg",
+    answer: "THE RUINS",
+    year: "2008",
+    tag: "classic"
+  },
+  {
+    id: "f_2695",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110677/scoopcast_frames/Tank_Girl_1995.jpg",
+    answer: "TANK GIRL",
+    year: "1995",
+    tag: "classic"
+  },
+  {
+    id: "f_2696",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597580/scoopcast_frames/Men_2022.jpg",
+    answer: "MEN",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2697",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110679/scoopcast_frames/Mississippi_Masala_1991.jpg",
+    answer: "MISSISSIPPI MASALA",
+    year: "1991",
+    tag: "classic"
+  },
+  {
+    id: "f_2698",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110680/scoopcast_frames/Stopmotion_2023.jpg",
+    answer: "STOPMOTION",
+    year: "2023",
+    tag: "classic"
+  },
+  {
+    id: "f_2699",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110683/scoopcast_frames/The_Set_Up_1949.jpg",
+    answer: "THE SET-UP",
+    year: "1949",
+    tag: "classic"
+  },
+  {
+    id: "f_2700",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110684/scoopcast_frames/Anna_2019.jpg",
+    answer: "ANNA",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2701",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110687/scoopcast_frames/The_Chaser_2008.jpg",
+    answer: "THE CHASER",
+    year: "2008",
+    tag: "classic"
+  },
+  {
+    id: "f_2702",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110688/scoopcast_frames/Lingua_Franca_2019.jpg",
+    answer: "LINGUA FRANCA",
+    year: "2019",
+    tag: "classic"
+  },
+  {
+    id: "f_2703",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597703/scoopcast_frames/Through_The_Olive_Trees_1994.jpg",
+    answer: "THROUGH THE OLIVE TREES",
+    year: "1994",
+    tag: "classic"
+  },
+  {
+    id: "f_2704",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110688/scoopcast_frames/Intrusion_2021.jpg",
+    answer: "INTRUSION",
+    year: "2021",
+    tag: "classic"
+  },
+  {
+    id: "f_2705",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110690/scoopcast_frames/Monkey_Man_2024.jpg",
+    answer: "MONKEY MAN",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_2706",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790598052/scoopcast_frames/Coup_De_Torchon_1981.jpg",
+    answer: "COUP DE TORCHON",
+    year: "1981",
+    tag: "classic"
+  },
+  {
+    id: "f_2707",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110693/scoopcast_frames/In_The_House_2012.jpg",
+    answer: "IN THE HOUSE",
+    year: "2012",
+    tag: "classic"
+  },
+  {
+    id: "f_2708",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588007/scoopcast_frames/Hotel_Monterey_1973.jpg",
+    answer: "HOTEL MONTEREY",
+    year: "1973",
+    tag: "classic"
+  },
+  {
+    id: "f_2709",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110694/scoopcast_frames/Nope_2022.jpg",
+    answer: "NOPE",
+    year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_2710",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794110695/scoopcast_frames/On_Dangerous_Ground_1951.jpg",
+    answer: "ON DANGEROUS GROUND",
+    year: "1951",
+    tag: "classic"
+  },
+  {
+    id: "f_2711",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790597368/scoopcast_frames/The_Wonderful_Story_of_Henry_Sugar_2023.jpg",
+    answer: "THE WONDERFUL STORY OF HENRY SUGAR",
+    year: "2023",
     tag: "classic"
   },
 
