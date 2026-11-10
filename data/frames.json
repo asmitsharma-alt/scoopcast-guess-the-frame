@@ -36248,5 +36248,12 @@
     "answer": "TEEN SPIRIT",
     "year": "2023",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1790588929/scoopcast_frames/The_Baby_Carriage_1963.jpg",
+    "answer": "THE BABY CARRIAGE",
+    "year": "1963",
+    "tag": "classic"
   }
 ]
