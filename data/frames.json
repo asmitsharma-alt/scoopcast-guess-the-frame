@@ -36262,5 +36262,12 @@
     "answer": "SUMMER OF 85",
     "year": "2020",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794347112/scoopcast_frames/In_The_Realm_of_the_Senses_1976.jpg",
+    "answer": "IN THE REALM OF THE SENSES",
+    "year": "1976",
+    "tag": "classic"
   }
 ]
