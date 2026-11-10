@@ -36255,5 +36255,12 @@
     "answer": "THE BABY CARRIAGE",
     "year": "1963",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794326438/scoopcast_frames/Summer_of_85_2020.jpg",
+    "answer": "SUMMER OF 85",
+    "year": "2020",
+    "tag": "classic"
   }
 ]
