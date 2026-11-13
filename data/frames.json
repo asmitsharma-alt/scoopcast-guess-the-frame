@@ -36276,5 +36276,12 @@
     "answer": "THRILLER: A CRUEL PICTURE",
     "year": "1973",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794544622/scoopcast_frames/The_Discreet_Charm_of_the_Bourgeoisie_1972.jpg",
+    "answer": "THE DISCREET CHARM OF THE BOURGEOISIE",
+    "year": "1972",
+    "tag": "classic"
   }
 ]
