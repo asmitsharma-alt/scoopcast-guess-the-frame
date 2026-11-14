@@ -18,21 +18,10 @@ if not m:
     exit(1)
 non_frames_code = m.group(1)
 
-lines = [
-    "export type MediaType = 'image' | 'dialogue' | 'eye';",
-    "",
-    "export interface CatalogItem {",
-    "  id: string;",
-    "  category: 'frames' | 'dialogue' | 'eyes' | 'tie_breaker';",
-    "  type: MediaType;",
-    "  content: string;",
-    "  revealContent?: string;",
-    "  dialogue?: string;",
-    "  answer: string;",
-    "  year?: string;",
-    "  aliases?: string[];",
-    "  tag?: 'new' | 'classic';",
-    "}",
+# Preserve catalog imports and metadata fields when regenerating frame entries.
+# Rebuilding a minimal interface here used to break dialogue imports and gameplay.
+header = cat_text.split('export const CATALOG:', 1)[0]
+lines = header.rstrip().splitlines() + [
     "",
     "export const CATALOG: CatalogItem[] = [",
     f"  // ── Guess The Frame ({len(frames)} Dynamic Cinema Frames) ──"
