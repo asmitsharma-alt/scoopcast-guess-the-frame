@@ -1,7 +1,7 @@
 /**
  * ═════════════════════════════════════════════════════════════════════
  * ScoopCast AAA Game Creation Wizard & Asset Preloader
- * 100% SVG Only | Zero Emoji Policy | Glassmorphism Cinematic UI
+ * Room setup controller: challenge selection, rounds and player profile
  * ═════════════════════════════════════════════════════════════════════
  */
 
@@ -153,7 +153,27 @@
       this.render();
       const modal = document.getElementById('gameCreationWizardModal');
       if (modal) {
+        this._previousFocus = document.activeElement;
+        modal.setAttribute('aria-hidden', 'false');
         modal.classList.add('active');
+        // Wait for the initially hidden dialog to become focusable.
+        setTimeout(() => {
+          if (modal.classList.contains('active') && !modal.contains(document.activeElement)) {
+            modal.querySelector('.gw-close-btn')?.focus({ preventScroll: true });
+          }
+        }, 50);
+        if (!this._keyboardBound) {
+          this._keyboardBound = true;
+          modal.addEventListener('keydown', event => {
+            event.stopPropagation();
+            if (event.key === 'Escape') { event.preventDefault(); this.close(); }
+            if (event.key !== 'Tab') return;
+            const controls = [...modal.querySelectorAll('button, input, [tabindex="0"]')].filter(el => !el.disabled && el.getClientRects().length);
+            const first = controls[0], last = controls[controls.length - 1];
+            if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+            else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+          });
+        }
         document.body.style.overflow = 'hidden';
       }
     },
@@ -162,6 +182,8 @@
       const modal = document.getElementById('gameCreationWizardModal');
       if (modal) {
         modal.classList.remove('active');
+        modal.setAttribute('aria-hidden', 'true');
+        this._previousFocus?.focus();
         document.body.style.overflow = '';
       }
     },
@@ -301,6 +323,8 @@
 
     updateRoundsSummary() {
       const total = this.getTotalRounds();
+      const liveRounds = document.getElementById('gwLiveRounds');
+      if (liveRounds) liveRounds.textContent = total;
       const isValid = total >= 3 && total <= 80;
 
       const countEl = document.getElementById('gwSummaryTotalCount');
@@ -435,6 +459,7 @@
 
         if (node) {
           node.classList.remove('active', 'completed');
+          node.setAttribute('aria-current', i === this.currentStep ? 'step' : 'false');
           if (i === this.currentStep) node.classList.add('active');
           else if (i < this.currentStep) node.classList.add('completed');
         }
@@ -457,11 +482,14 @@
         if (!card) return;
         const isSelected = this.state.sections.includes(sec);
         card.classList.toggle('selected', isSelected);
+        card.setAttribute('aria-pressed', String(isSelected));
+        const art = card.querySelector('.gw-sec-art');
+        if (art) art.innerHTML = WIZARD_ICONS[sec];
       });
 
       const countBadge = document.getElementById('gwSelectedSectionsCount');
       if (countBadge) {
-        countBadge.innerHTML = `${WIZARD_ICONS.check} <span>SELECTED: ${this.state.sections.length} OF 3</span>`;
+        countBadge.textContent = `${this.state.sections.length} OF 3 SELECTED`;
       }
     },
 
@@ -487,15 +515,16 @@
               <span class="gw-sec-icon-wrap" style="width:40px;height:40px;border-radius:10px;">
                 ${meta.icon}
               </span>
-              <span class="gw-round-sec-name">${meta.name}</span>
+              <span class="gw-round-name-group"><span class="gw-round-sec-name">${meta.name}</span><small>1–${maxPerSec} rounds</small></span>
             </div>
 
             <div class="gw-round-stepper-wrap">
-              <button type="button" class="gw-step-btn" onclick="CreateRoomWizard.adjustSectionRounds('${secKey}', -1)" aria-label="Decrease rounds">−</button>
+              <button type="button" class="gw-step-btn" onclick="CreateRoomWizard.adjustSectionRounds('${secKey}', -1)" aria-label="Decrease ${meta.name.toLowerCase()} rounds">−</button>
               <input
                 type="number"
                 id="gwRoundInput-${secKey}"
                 class="gw-stepper-val gw-stepper-input"
+                aria-label="${meta.name.toLowerCase()} rounds"
                 value="${currentCount}"
                 min="1"
                 max="${maxPerSec}"
@@ -508,13 +537,15 @@
                 onblur="CreateRoomWizard.handleRoundBlur('${secKey}', this)"
                 onkeydown="if(event.key==='Enter'){this.blur();}"
               />
-              <button type="button" class="gw-step-btn" onclick="CreateRoomWizard.adjustSectionRounds('${secKey}', 1)" aria-label="Increase rounds">+</button>
+              <button type="button" class="gw-step-btn" onclick="CreateRoomWizard.adjustSectionRounds('${secKey}', 1)" aria-label="Increase ${meta.name.toLowerCase()} rounds">+</button>
             </div>
           </div>
         `;
       }).join('');
 
       const total = this.getTotalRounds();
+      const liveRounds = document.getElementById('gwLiveRounds');
+      if (liveRounds) liveRounds.textContent = total;
       const isValid = total >= 3 && total <= 80;
 
       container.innerHTML = html + `
