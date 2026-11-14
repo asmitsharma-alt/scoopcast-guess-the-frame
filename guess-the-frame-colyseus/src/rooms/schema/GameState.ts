@@ -52,6 +52,7 @@ export class GameState extends Schema {
   @type("string") phase: string = "lobby"; // lobby | countdown | playing | round_reveal | tie_breaker | game_over
   @type("number") currentRound: number = 0;
   @type("number") totalRounds: number = 20;
+  @type("number") revealDeadline: number = 0;
   @type("number") timeRemaining: number = 30;
   @type("string") currentMediaType: string = "image"; // image | dialogue | eye
   @type("string") currentMediaContent: string = "";   // frame path or dialogue text

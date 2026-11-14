@@ -8,6 +8,7 @@
     "start": "node dist/index.js",
     "dev": "ts-node src/index.ts",
     "test": "ts-node tests/runAllTests.ts",
+    "test:gameplay": "node tests/mediaLoader.test.js && ts-node tests/gameplayRegression.test.ts",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [

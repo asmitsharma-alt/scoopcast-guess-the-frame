@@ -13741,6 +13741,7 @@
       document.write('<script src="https://unpkg.com/colyseus.js@^0.15.0/dist/colyseus.js"><\/script>');
     }
   </script>
+  <script src="/android/js/mediaLoader.js?v=1"></script>
 </head>
 
 <body oncontextmenu="return false;" ondragstart="return false;">
@@ -19368,6 +19369,7 @@
       },
 
       startMatch() {
+        if (this._mediaLoading || this._mediaFailed) { alert("Some frames could not load. Use Retry loading before starting."); return; }
         if (!this.isHost) return;
         if (!this.colyseusRoom) {
           console.error('[MultiplayerEngine] Cannot start match: not connected to Colyseus room');
@@ -20091,6 +20093,17 @@
       },
 
       hostNextRound() {
+        if (!this.isHost || this._nextPending) return;
+        if (this.colyseusRoom) {
+          this._nextPending = true;
+          setTimeout(() => {
+            if (this._nextPending && this.colyseusRoom?.state?.phase === 'round_reveal') {
+              this._nextPending = false;
+              const btn = document.getElementById('ansNextRoundBtn');
+              if (btn) { btn.disabled = false; btn.textContent = 'RETRY NEXT ROUND'; }
+            }
+          }, 5000);
+        }
         if (this._hostAutoAdvanceTimer) clearInterval(this._hostAutoAdvanceTimer);
         if (this._clientWaitTimer) clearInterval(this._clientWaitTimer);
         const nextBtn = document.getElementById('ansNextRoundBtn');
@@ -20459,6 +20472,31 @@
       }
 ,
 
+      async preloadMatchMedia(room, data) {
+        if (!Array.isArray(data?.mediaUrls)) return;
+        const generation = this._preloadGeneration = (this._preloadGeneration || 0) + 1;
+        this._mediaLoading = true;
+        const result = await FrameDisplay.warmPlaylistUrls(data.mediaUrls);
+        if (generation !== this._preloadGeneration || room !== this.colyseusRoom) return;
+        this._mediaLoading = false;
+        this._mediaFailed = !!result.failed.length;
+        room.send('asset_progress', { progress: this._mediaFailed ? 0 : 100, status: this._mediaFailed ? 'error' : 'ready' });
+        let notice = document.getElementById('mediaLoadNotice');
+        if (!this._mediaFailed) { if (notice) notice.remove(); return; }
+        if (!notice) {
+          notice = document.createElement('div');
+          notice.id = 'mediaLoadNotice';
+          notice.setAttribute('role', 'status');
+          notice.style.cssText = 'position:fixed;bottom:16px;left:16px;z-index:99999;background:white;color:black;padding:12px;border:3px solid black;max-width:90vw';
+          document.body.appendChild(notice);
+        }
+        notice.textContent = result.failed.length + ' frame(s) failed to load. ';
+        const retry = document.createElement('button');
+        retry.textContent = 'Retry loading';
+        retry.onclick = () => { notice.textContent = 'Retrying...'; this.preloadMatchMedia(room, data); };
+        notice.appendChild(retry);
+      },
+
       bindColyseusGame(room) {
         this.colyseusRoom = room;
 
@@ -20585,30 +20623,8 @@
           this.renderLobbyUI();
         });
 
-        room.onMessage("preload_match_media", (data) => {
-          if (data && Array.isArray(data.mediaUrls)) {
-            console.log(`[FrameDisplay] Preloading ${data.mediaUrls.length} match frames for zero-latency gameplay...`);
-            if (typeof FrameDisplay !== 'undefined' && FrameDisplay.warmPlaylistUrls) {
-              FrameDisplay.warmPlaylistUrls(data.mediaUrls).then(() => {
-                const me = GS.players.find(p => p.id === this.playerId);
-                if (me) {
-                  me.assetProgress = 100;
-                  me.assetStatus = 'ready';
-                  me.isReady = true;
-                  me.loaded = true;
-                }
-                if (typeof UI !== 'undefined' && UI.updateLoadProgress) {
-                  UI.updateLoadProgress(100, 'lobby');
-                }
-                if (this.colyseusRoom) {
-                  this.colyseusRoom.send('asset_progress', { progress: 100, status: 'ready' });
-                  this.colyseusRoom.send('player_ready', { isReady: true });
-                }
-                this.renderLobbyUI();
-              });
-            }
-          }
-        });
+        room.onMessage("preload_match_media", data => this.preloadMatchMedia(room, data));
+        room.send('request_preload');
 
         if (room.state && room.state.currentRoundWinners) {
           room.state.currentRoundWinners.onAdd((winner) => {
@@ -20655,6 +20671,20 @@
 
         room.onStateChange((state) => {
           if (!state) return;
+          if (state.phase !== 'round_reveal') this._nextPending = false;
+          else {
+            const next = document.getElementById('ansNextRoundBtn');
+            const wait = document.getElementById('ansWaitingHostPill');
+            if (next && !this._nextPending) next.textContent = (state.currentRound >= state.totalRounds ? 'FINISH MATCH' : 'NEXT ROUND') + ' (' + state.timeRemaining + 's)';
+            if (wait) wait.textContent = 'WAITING FOR HOST... (' + state.timeRemaining + 's)';
+          }
+          if (state.phase === 'playing' || state.phase === 'tie_breaker') {
+            const me = state.players.get(this.playerId);
+            for (const id of ['onlineGuessInput', 'onlineGuessSubmitBtn', 'chatHintBtn', 'hfbHintBtn', 'mobileQuickHintBtn']) {
+              const el = document.getElementById(id);
+              if (el) el.disabled = !!state.isPaused || !!me?.hasGuessedCorrectly || (id.includes('Hint') && !!me?.hasUsedHint);
+            }
+          }
 
           // 1. Sync players, hosts & scores & asset status
           if (state.players) {
@@ -20756,7 +20786,7 @@
             if (typeof UI !== 'undefined' && UI.showRoundIntro) {
               UI.showRoundIntro(roundNum, state.totalRounds || 20, state.currentMediaType || 'image');
             }
-          } else if (state.phase === "playing") {
+          } else if (state.phase === "playing" || state.phase === "tie_breaker") {
             if (typeof UI !== 'undefined' && UI.hideRoundIntro) {
               UI.hideRoundIntro();
             }
@@ -20925,19 +20955,7 @@
                 if (waitPill) waitPill.style.display = 'none';
 
                 if (this._hostAutoAdvanceTimer) clearInterval(this._hostAutoAdvanceTimer);
-                let hostCountdown = 20;
-                this._hostAutoAdvanceTimer = setInterval(() => {
-                  hostCountdown--;
-                  if (nextBtn && nextBtn.style.display !== 'none' && !nextBtn.disabled) {
-                    nextBtn.innerHTML = `${baseLabel} (${hostCountdown}s) ${iconHtml}`;
-                  }
-                  if (hostCountdown <= 0) {
-                    clearInterval(this._hostAutoAdvanceTimer);
-                    if (this.isHost && document.getElementById('answerOverlay') && document.getElementById('answerOverlay').classList.contains('visible')) {
-                      this.hostNextRound();
-                    }
-                  }
-                }, 1000);
+
               } else {
                 if (nextBtn) nextBtn.style.display = 'none';
                 if (waitPill) {
@@ -20945,16 +20963,7 @@
                   waitPill.innerHTML = (typeof SvgIcons !== 'undefined' ? SvgIcons.hourglass : '') + ' WAITING FOR HOST... (20s)';
                 }
                 if (this._clientWaitTimer) clearInterval(this._clientWaitTimer);
-                let clientCountdown = 20;
-                this._clientWaitTimer = setInterval(() => {
-                  clientCountdown--;
-                  if (waitPill && waitPill.style.display !== 'none') {
-                    waitPill.innerHTML = (typeof SvgIcons !== 'undefined' ? SvgIcons.hourglass : '') + ' WAITING FOR HOST... (' + clientCountdown + 's)';
-                  }
-                  if (clientCountdown <= 0) {
-                    clearInterval(this._clientWaitTimer);
-                  }
-                }, 1000);
+
               }
             }
           } else if (state.phase === "game_over") {
@@ -22111,17 +22120,9 @@
         }
         const src = optimizeCloudinaryUrl(rawSrc);
         if (GS.imageCache.has(src)) return Promise.resolve(GS.imageCache.get(src));
-        return new Promise((resolve) => {
-          const img = new Image();
-          img.decoding = 'async';
-          img.fetchPriority = 'high';
-          img.onload = async () => {
-            try { if (img.decode) await img.decode(); } catch(e) {}
-            GS.imageCache.set(src, img);
-            resolve(img);
-          };
-          img.onerror = () => resolve(null);
-          img.src = src;
+        return GameMedia.load(src).then(img => {
+          if (img) GS.imageCache.set(src, img);
+          return img;
         });
       },
 
@@ -22143,12 +22144,7 @@
 
       /* Instant warmup of match frame URLs into memory */
       async warmPlaylistUrls(urls) {
-        if (!Array.isArray(urls) || urls.length === 0) return;
-        const BATCH = 8;
-        for (let i = 0; i < urls.length; i += BATCH) {
-          const chunk = urls.slice(i, i + BATCH);
-          await Promise.allSettled(chunk.map(src => this.preloadImage(src)));
-        }
+        return GameMedia.batch(urls, url => this.preloadImage(url));
       },
 
       /* Preload all frames for progress tracking */

@@ -33,6 +33,8 @@ export class TriviaRoom extends Room<GameState> {
   private countdownTimer: any = null;
   private roundIntroTimer: any = null;
   private gameSeed: string = "";
+  private tieBreakerPlayed = false;
+  private tieBreakerPlayers = new Set<string>();
   private roundStartTime: number = 0;
   private playerGuessTimes: Map<string, number> = new Map();
   private playerCorrectCount: Map<string, number> = new Map();
@@ -227,12 +229,12 @@ export class TriviaRoom extends Room<GameState> {
     }
 
     try {
-      // Immediate cleanup for voluntary leaves OR lobby / game_over (prevents ghost players in lobby)
-      if (consented || this.state.phase === "lobby" || this.state.phase === "game_over") {
+      // Voluntary leaves and completed games are removed immediately.
+      if (consented || this.state.phase === "game_over") {
         throw new Error("immediate leave");
       }
-      // Unconsented disconnects during active gameplay get resilient timeout to reconnect
-      await this.allowReconnection(client, GAME_CONFIG.reconnectionTimeout || 40);
+      // Brief lobby drops retain a slot for 15s; active games retain it for 40s.
+      await this.allowReconnection(client, this.state.phase === "lobby" ? 15 : (GAME_CONFIG.reconnectionTimeout || 40));
       player.connected = true;
       this.addSystemChatMessage(`🔄 ${player.name} reconnected!`);
     } catch (e) {
@@ -278,6 +280,9 @@ export class TriviaRoom extends Room<GameState> {
 
   private setupMessageHandlers() {
     // ── Application-level Heartbeat / Keep-Alive ──
+    this.onMessage("request_preload", client => {
+      client.send("preload_match_media", { mediaUrls: this.getPreloadMediaUrls() });
+    });
     this.onMessage("ping", (client) => {
       client.send("pong", { timestamp: Date.now() });
     });
@@ -299,7 +304,8 @@ export class TriviaRoom extends Room<GameState> {
       const progress = Math.min(100, Math.max(0, Math.round(Number(message?.progress) || 0)));
       player.assetProgress = progress;
       player.assetStatus = String(message?.status || (progress >= 100 ? 'ready' : 'downloading'));
-      if (progress >= 100) {
+      if (player.assetStatus === "error") player.isReady = false;
+      if (progress >= 100 && player.assetStatus !== "error") {
         player.isReady = true;
         player.assetStatus = 'ready';
       }
@@ -400,6 +406,9 @@ export class TriviaRoom extends Room<GameState> {
       this.broadcast("preload_match_media", { mediaUrls: mediaUrlsToPreload });
 
       // Reset player scores & round status
+      this.tieBreakerPlayed = false;
+      this.tieBreakerPlayers.clear();
+      this.state.isPaused = false;
       this.playerGuessTimes.clear();
       this.playerCorrectCount.clear();
       this.state.players.forEach((p) => {
@@ -466,6 +475,11 @@ export class TriviaRoom extends Room<GameState> {
       };
       this.buildPlaylist(message?.category || 'all', totalRounds, message?.weeklyOnly || false, roundsByModeObj);
 
+      this.state.players.forEach(p => {
+        p.isReady = false;
+        p.assetProgress = 0;
+        p.assetStatus = 'downloading';
+      });
       // Broadcast only the exact frames needed for this newly configured match
       const mediaUrlsToPreload = this.getPreloadMediaUrls();
       this.broadcast("preload_match_media", { mediaUrls: mediaUrlsToPreload });
@@ -546,6 +560,9 @@ export class TriviaRoom extends Room<GameState> {
       this.state.revealedContent = "";
       this.state.currentRoundWinners.clear();
       this.state.chatMessages.clear();
+      this.tieBreakerPlayed = false;
+      this.tieBreakerPlayers.clear();
+      this.state.isPaused = false;
       this.playerGuessTimes.clear();
       this.playerCorrectCount.clear();
       this.state.players.forEach(p => {
@@ -573,7 +590,8 @@ export class TriviaRoom extends Room<GameState> {
     this.onMessage("submit_guess", (client, message: { text: string }) => {
       const player = this.state.players.get(client.sessionId);
       if (!player || !player.connected) return;
-      if (this.state.phase !== "playing" || player.hasGuessedCorrectly) return;
+      if ((this.state.phase !== "playing" && this.state.phase !== "tie_breaker") || this.state.isPaused || player.hasGuessedCorrectly) return;
+      if (this.state.phase === "tie_breaker" && !this.tieBreakerPlayers.has(player.id)) return;
 
       const guessText = String(message?.text || '').trim();
       if (!guessText) return;
@@ -593,7 +611,8 @@ export class TriviaRoom extends Room<GameState> {
     this.onMessage("request_hint", (client) => {
       const player = this.state.players.get(client.sessionId);
       if (!player || !player.connected) return;
-      if (this.state.phase !== "playing" || player.hasGuessedCorrectly || player.hasUsedHint) return;
+      if ((this.state.phase !== "playing" && this.state.phase !== "tie_breaker") || this.state.isPaused || player.hasGuessedCorrectly || player.hasUsedHint) return;
+      if (this.state.phase === "tie_breaker" && !this.tieBreakerPlayers.has(player.id)) return;
 
       player.hasUsedHint = true;
       player.score = Math.max(0, player.score - GAME_CONFIG.scoring.hintCost);
@@ -628,7 +647,7 @@ export class TriviaRoom extends Room<GameState> {
     this.onMessage("skip_round", (client) => {
       const player = this.state.players.get(client.sessionId);
       if (!player || !player.isHost) return;
-      if (this.state.phase !== "playing" && this.state.phase !== "round_intro") return;
+      if (this.state.phase !== "playing" && this.state.phase !== "tie_breaker" && this.state.phase !== "round_intro") return;
 
       if (this.roundIntroTimer) {
         clearTimeout(this.roundIntroTimer);
@@ -642,7 +661,7 @@ export class TriviaRoom extends Room<GameState> {
     this.onMessage("pause_game", (client) => {
       const player = this.state.players.get(client.sessionId);
       if (!player || !player.isHost) return;
-      if (this.state.phase !== "playing") return;
+      if (this.state.phase !== "playing" && this.state.phase !== "tie_breaker") return;
 
       this.state.isPaused = !this.state.isPaused;
       this.addSystemChatMessage(this.state.isPaused ? `⏸ Host paused the game` : `▶ Host resumed the game`);
@@ -659,7 +678,7 @@ export class TriviaRoom extends Room<GameState> {
         this.autoAdvanceTimer = null;
       }
 
-      if (this.state.phase === "round_reveal" || this.state.phase === "tie_breaker") {
+      if (this.state.phase === "round_reveal") {
         this.advanceNext();
       }
     });
@@ -673,13 +692,13 @@ export class TriviaRoom extends Room<GameState> {
       if (!rawText || rawText.length > 200) return;
 
       // During a round, check if the chat message is a spoiler or a direct guess
-      if (this.state.phase === "playing" && this.currentSecretAnswer) {
+      if ((this.state.phase === "playing" || this.state.phase === "tie_breaker") && this.currentSecretAnswer) {
         const isSpoiler = FuzzyMatcher.isAnswerOrSpoiler(rawText, this.currentSecretAnswer);
         const isDirectGuess = FuzzyMatcher.isMatch(rawText, this.currentSecretAnswer);
         const hasSpoilerChatter = /\b(answer\s+is|it['’]?s\s+|for\s+sure|i\s+think|answer\s*:|the\s+answer)\b/i.test(rawText);
 
         // If it's a clean direct guess without spoiler chatter and player hasn't guessed, auto-accept it
-        if (!player.hasGuessedCorrectly && isDirectGuess && !hasSpoilerChatter) {
+        if (!this.state.isPaused && !player.hasGuessedCorrectly && isDirectGuess && !hasSpoilerChatter && (this.state.phase !== "tie_breaker" || this.tieBreakerPlayers.has(player.id))) {
           this.awardCorrectGuess(client, player);
           return;
         }
@@ -712,7 +731,7 @@ export class TriviaRoom extends Room<GameState> {
   /** Shared helper: award points, streaks, and notify the client for a correct guess. */
   private awardCorrectGuess(client: any, player: any) {
     if (this.state.phase !== "playing" && this.state.phase !== "tie_breaker") return;
-    if (player.hasGuessedCorrectly) return;
+    if (this.state.isPaused || player.hasGuessedCorrectly) return;
     player.hasGuessedCorrectly = true;
     const guessSeconds = Math.max(0.1, Number(((Date.now() - this.roundStartTime) / 1000).toFixed(2)));
     this.playerGuessTimes.set(player.id, guessSeconds);
@@ -753,10 +772,15 @@ export class TriviaRoom extends Room<GameState> {
     });
 
     // Dedicated round winner banner is handled authoritatively by state.currentRoundWinners.onAdd
-    this.checkRoundCompletion();
+    if (this.state.phase === "tie_breaker") this.finishRound();
+    else this.checkRoundCompletion();
   }
 
   private updateTick() {
+    if (this.state.phase === "round_reveal") {
+      this.state.timeRemaining = Math.max(0, Math.ceil((this.state.revealDeadline - Date.now()) / 1000));
+      return;
+    }
     if ((this.state.phase === "playing" || this.state.phase === "tie_breaker") && !this.state.isPaused) {
       this.state.timeRemaining--;
       if (this.state.timeRemaining <= 0) {
@@ -823,6 +847,10 @@ export class TriviaRoom extends Room<GameState> {
   }
 
   private finishRound() {
+    if (this.state.phase !== "playing" && this.state.phase !== "tie_breaker" && this.state.phase !== "round_intro") return;
+    this.state.isPaused = false;
+    this.state.timeRemaining = GAME_CONFIG.autoAdvanceDuration;
+    this.state.revealDeadline = Date.now() + GAME_CONFIG.autoAdvanceDuration * 1000;
     if (this.roundIntroTimer) {
       clearTimeout(this.roundIntroTimer);
       this.roundIntroTimer = null;
@@ -910,9 +938,18 @@ export class TriviaRoom extends Room<GameState> {
     const topPlayers = Array.from(this.state.players.values()).filter(p => p.score === highestScore && highestScore > 0);
 
     // If top 2+ players are tied, trigger Tie Breaker
-    if (topPlayers.length > 1 && this.state.phase !== "tie_breaker") {
-      const tieBreakers = CATALOG.filter(c => c.category === 'tie_breaker');
+    if (topPlayers.length > 1 && !this.tieBreakerPlayed) {
+      const dedicated = CATALOG.filter(c => c.category === 'tie_breaker');
+      const playedIds = new Set(this.currentPlaylist.map(item => item.id));
+      const freshFrames = CATALOG.filter(c => c.category === 'frames' && !playedIds.has(c.id));
+      const tieBreakers = dedicated.length ? dedicated : freshFrames;
       if (tieBreakers.length > 0) {
+        this.tieBreakerPlayed = true;
+        this.tieBreakerPlayers = new Set(topPlayers.map(p => p.id));
+        this.playerGuessTimes.clear();
+        this.roundStartTime = Date.now();
+        this.state.isPaused = false;
+        this.state.revealedContent = "";
         const tbItem = tieBreakers[Math.floor(Math.random() * tieBreakers.length)];
         this.currentSecretItem = tbItem;
         this.currentSecretAnswer = tbItem.answer;

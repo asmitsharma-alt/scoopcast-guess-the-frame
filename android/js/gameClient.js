@@ -536,6 +536,7 @@ const GameClient = {
 
   broadcastState(reason = 'UPDATE') {
     if (!this.isHost || !this.colyseusRoom) return;
+    if (this._mediaLoading || this._mediaFailed) { UI.showToast("Some frames could not load. Use Retry loading before starting."); return; }
     this.colyseusRoom.send('update_settings', {
       hostSettings: this.hostSettings,
       reason
@@ -976,14 +977,6 @@ const GameClient = {
   startGame(options = {}) {
     if (!this.isHost || !this.colyseusRoom) return;
 
-    // Ensure host is always ready
-    const me = (this.players || []).find(p => p.id === this.playerId);
-    if (me && !me.isReady) {
-      me.isReady = true;
-      me.loaded = true;
-      try { this.colyseusRoom.send('player_ready', { isReady: true }); } catch (e) {}
-    }
-
     const otherUnready = (this.players || []).filter(p => p.id !== this.playerId && !p.isReady && !p.loaded);
     if (otherUnready.length > 0) {
       if (typeof UI !== 'undefined') {
@@ -1065,6 +1058,7 @@ const GameClient = {
   },
 
   submitGuess(text) {
+    if (this.colyseusRoom && (this.colyseusRoom.state.isPaused || !['playing', 'tie_breaker'].includes(this.colyseusRoom.state.phase))) return;
     const clean = String(text || '').trim();
     if (!clean) return;
 
@@ -1087,6 +1081,7 @@ const GameClient = {
   },
 
   requestHint() {
+    if (this.colyseusRoom && (this.colyseusRoom.state.isPaused || !['playing', 'tie_breaker'].includes(this.colyseusRoom.state.phase))) return;
     if (this.hasUsedHintThisRound || this.hasGuessedThisRound) return;
     this.hasUsedHintThisRound = true;
 
@@ -1106,7 +1101,17 @@ const GameClient = {
 
   nextRound() {
     this.stopRevealTimer();
-    if (!this.isHost) return;
+    if (!this.isHost || this._nextPending) return;
+    this._nextPending = true;
+    const btn = document.getElementById('btnNextRound');
+    if (btn) { btn.disabled = true; btn.textContent = 'STARTING NEXT ROUND...'; }
+    setTimeout(() => {
+      if (this._nextPending && this.colyseusRoom?.state?.phase === 'round_reveal') {
+        this._nextPending = false;
+        if (btn) { btn.disabled = false; btn.textContent = 'RETRY NEXT ROUND'; }
+        UI.showToast('Round change not confirmed. Check your connection and retry.');
+      }
+    }, 5000);
     if (this.colyseusRoom) {
       this.colyseusRoom.send("next_round");
     } else {
@@ -1152,6 +1157,28 @@ const GameClient = {
     if (this.colyseusRoom) {
       this.colyseusRoom.send("send_chat", { text: clean });
     }
+  },
+
+  async preloadMatchMedia(room, data) {
+    if (!Array.isArray(data?.mediaUrls)) return;
+    const generation = this._preloadGeneration = (this._preloadGeneration || 0) + 1;
+    this._lastMediaUrls = data.mediaUrls;
+    this._mediaLoading = true;
+    const result = await MediaCache.preloadBatch(data.mediaUrls, 8);
+    if (generation !== this._preloadGeneration || room !== this.colyseusRoom) return;
+    this._mediaLoading = false;
+    this._mediaFailed = !!result.failed.length;
+    room.send('asset_progress', { progress: this._mediaFailed ? 0 : 100, status: this._mediaFailed ? 'error' : 'ready' });
+    if (this._mediaFailed) {
+      UI.showNetworkStatus(result.failed.length + ' frame(s) failed to load.');
+      const badge = document.getElementById('networkStatusBadge');
+      if (badge && !badge.querySelector('button')) {
+        const retry = document.createElement('button');
+        retry.textContent = 'Retry loading';
+        retry.onclick = () => { retry.remove(); this.preloadMatchMedia(room, data); };
+        badge.appendChild(retry);
+      }
+    } else if (!this.isPaused) UI.hideNetworkStatus();
   },
 
   bindColyseusGame(room) {
@@ -1203,7 +1230,7 @@ const GameClient = {
       if (res && res.isCorrect) {
         this.hasGuessedThisRound = true;
         if (typeof Haptics !== 'undefined') Haptics.correct();
-        if (typeof SoundEffects !== 'undefined') SoundEffects.playSuccess();
+        if (typeof SoundEffects !== 'undefined') SoundEffects.playCorrect();
         const me = this.players.find(p => p.id === this.playerId);
         if (me) me.score = (me.score || 0) + (res.points || 0);
         if (typeof UI !== 'undefined') {
@@ -1267,28 +1294,8 @@ const GameClient = {
       }
     });
 
-    room.onMessage("preload_match_media", (data) => {
-      if (data && Array.isArray(data.mediaUrls)) {
-        console.log(`[MediaCache] Fast-preloading ${data.mediaUrls.length} match frames...`);
-        if (typeof MediaCache !== 'undefined' && MediaCache.preloadBatch) {
-          MediaCache.preloadBatch(data.mediaUrls, 8).then(() => {
-            const me = this.players.find(p => p.id === this.playerId);
-            if (me) {
-              me.assetProgress = 100;
-              me.assetStatus = 'ready';
-              me.isReady = true;
-            }
-            if (this.colyseusRoom) {
-              this.colyseusRoom.send('asset_progress', { progress: 100, status: 'ready' });
-              this.colyseusRoom.send('player_ready', { isReady: true });
-            }
-            if (typeof UI !== 'undefined' && UI.renderLobbyPlayers) {
-              UI.renderLobbyPlayers();
-            }
-          });
-        }
-      }
-    });
+    room.onMessage("preload_match_media", data => this.preloadMatchMedia(room, data));
+    room.send('request_preload');
 
     room.onMessage("host_migrated", (data) => {
       console.log('[Colyseus] Host migrated to:', data);
@@ -1418,6 +1425,27 @@ const GameClient = {
         }
       }
 
+      const paused = !!state.isPaused;
+      if (this.isPaused !== paused) {
+        this.isPaused = paused;
+        if (paused) UI.showNetworkStatus('Game paused by host');
+        else UI.hideNetworkStatus();
+      }
+      if (state.phase === 'playing' || state.phase === 'tie_breaker') {
+        const me = state.players.get(this.playerId);
+        const input = document.getElementById('mobileGuessInput');
+        const hint = document.getElementById('mobileHintBtn');
+        if (input) input.disabled = paused || !!me?.hasGuessedCorrectly;
+        if (hint) hint.disabled = paused || !!me?.hasGuessedCorrectly || !!me?.hasUsedHint;
+      }
+      if (state.phase === 'round_reveal') {
+        const btn = document.getElementById('btnNextRound');
+        const wait = document.getElementById('revealWaitingNotice');
+        const label = state.currentRound >= state.totalRounds ? 'FINISH MATCH' : 'NEXT ROUND';
+        if (btn && !this._nextPending) btn.textContent = label + ' (' + state.timeRemaining + 's)';
+        if (wait) wait.textContent = 'WAITING FOR HOST... (' + state.timeRemaining + 's)';
+      } else this._nextPending = false;
+
       // 2. Phase transitions
       if (state.phase === "lobby") {
         if (this.isMatchActive) {
@@ -1446,7 +1474,7 @@ const GameClient = {
         if (typeof UI !== 'undefined' && UI.showRoundIntro) {
           UI.showRoundIntro(state.currentRound || 1, state.totalRounds || 20, state.currentMediaType || 'image');
         }
-      } else if (state.phase === "playing") {
+      } else if (state.phase === "playing" || state.phase === "tie_breaker") {
         if (typeof UI !== 'undefined' && UI.hideRoundIntro) {
           UI.hideRoundIntro();
         }
@@ -1561,6 +1589,7 @@ const GameClient = {
       const token = sessionStorage.getItem('gtf_m_reconnection_token');
       if (code !== 1000 && token && !this._isReconnecting) {
         this._isReconnecting = true;
+        UI.showNetworkStatus("Connection interrupted. Reconnecting...");
         if (typeof UI !== 'undefined' && UI.showToast) {
           UI.showToast('⚠️ Connection interrupted. Reconnecting...');
         }
@@ -1586,6 +1615,7 @@ const GameClient = {
           this.colyseusRoom = reconnectedRoom;
           this.playerId = reconnectedRoom.sessionId;
           this.bindColyseusGame(reconnectedRoom);
+          UI.hideNetworkStatus();
           if (typeof UI !== 'undefined' && UI.showToast) {
             UI.showToast('✅ Restored connection to game!');
           }
@@ -1597,6 +1627,7 @@ const GameClient = {
       }
 
       this.colyseusRoom = null;
+      if (code !== 1000) UI.showNetworkStatus("Disconnected. Rejoin the room to continue.");
     });
   },
 

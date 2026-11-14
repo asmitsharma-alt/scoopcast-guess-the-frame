@@ -106,34 +106,10 @@ const MediaCache = {
       return this.inflight.get(url);
     }
 
-    const p = new Promise((resolve) => {
-      const img = new Image();
-      img.decoding = 'async';
-      img.fetchPriority = 'high';
-      img.src = url;
-      if (typeof img.decode === 'function') {
-        img.decode().then(() => {
-          this.cache.set(url, img);
-          this.inflight.delete(url);
-          resolve(img);
-        }).catch(() => {
-          if (img.complete && img.naturalWidth > 0) {
-            this.cache.set(url, img);
-          }
-          this.inflight.delete(url);
-          resolve(img);
-        });
-      } else {
-        img.onload = () => {
-          this.cache.set(url, img);
-          this.inflight.delete(url);
-          resolve(img);
-        };
-        img.onerror = () => {
-          this.inflight.delete(url);
-          resolve(null);
-        };
-      }
+    const p = GameMedia.load(url).then(img => {
+      if (img) this.cache.set(url, img);
+      this.inflight.delete(url);
+      return img;
     });
 
     this.inflight.set(url, p);
@@ -141,19 +117,7 @@ const MediaCache = {
   },
 
   async preloadBatch(urls, concurrency = 12) {
-    if (!Array.isArray(urls) || urls.length === 0) return;
-    const cleanUrls = [...new Set(urls.filter(Boolean))];
-    let idx = 0;
-    const worker = async () => {
-      while (idx < cleanUrls.length) {
-        const target = cleanUrls[idx++];
-        try {
-          await this.preload(target);
-        } catch(e) {}
-      }
-    };
-    const workers = Array.from({ length: Math.min(concurrency, cleanUrls.length) }, () => worker());
-    await Promise.allSettled(workers);
+    return GameMedia.batch(urls, url => this.preload(url), concurrency);
   },
 
   preloadCatalog() {
@@ -1177,6 +1141,8 @@ const UI = {
           };
           imgEl.onerror = () => {
             if (container) container.classList.remove('is-loading');
+            imgEl.alt = 'Frame unavailable';
+            this.showToast('Frame failed to load. Ask the host to skip this round.');
           };
           MediaCache.preload(targetUrl);
         }
@@ -1404,7 +1370,7 @@ const UI = {
           ? '<svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>'
           : '<svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" x2="19" y1="5" y2="19"/></svg>';
         const baseText = isLast ? 'FINISH MATCH' : 'NEXT ROUND';
-        let countdown = 15;
+        let countdown = GameClient.colyseusRoom?.state?.timeRemaining ?? 20;
         nextBtn.innerHTML = `${baseText} (${countdown}s) ${iconSvg}`;
 
         nextBtn.onclick = (e) => {
@@ -1418,7 +1384,7 @@ const UI = {
           }
         };
 
-        if (typeof GameClient !== 'undefined') {
+        if (typeof GameClient !== 'undefined' && !GameClient.colyseusRoom) {
           GameClient.stopRevealTimer();
           GameClient.revealTimerInterval = setInterval(() => {
             countdown--;
@@ -1439,10 +1405,10 @@ const UI = {
       if (waitNotice) {
         waitNotice.style.display = 'flex';
         const hourglassIcon = '<svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></svg>';
-        let clientWait = 15;
+        let clientWait = GameClient.colyseusRoom?.state?.timeRemaining ?? 20;
         waitNotice.innerHTML = `<div style="display:flex; align-items:center; justify-content:center; gap:6px;">${hourglassIcon} <span>Waiting for host to start next round... (${clientWait}s)</span></div>`;
 
-        if (typeof GameClient !== 'undefined') {
+        if (typeof GameClient !== 'undefined' && !GameClient.colyseusRoom) {
           GameClient.stopRevealTimer();
           GameClient.revealTimerInterval = setInterval(() => {
             clientWait--;
