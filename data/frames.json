@@ -36290,5 +36290,12 @@
     "answer": "CAT'S EYE",
     "year": "1985",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1794895455/scoopcast_frames/Fantasia_1940.jpg",
+    "answer": "FANTASIA",
+    "year": "1940",
+    "tag": "classic"
   }
 ]
