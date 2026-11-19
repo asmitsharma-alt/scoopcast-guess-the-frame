@@ -36297,5 +36297,12 @@
     "answer": "FANTASIA",
     "year": "1940",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795066204/scoopcast_frames/The_French_Connection_II_1975.jpg",
+    "answer": "THE FRENCH CONNECTION II",
+    "year": "1975",
+    "tag": "classic"
   }
 ]
