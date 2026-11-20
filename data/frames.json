@@ -36304,5 +36304,12 @@
     "answer": "THE FRENCH CONNECTION II",
     "year": "1975",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795151971/scoopcast_frames/Trafic_1971.jpg",
+    "answer": "TRAFIC",
+    "year": "1971",
+    "tag": "classic"
   }
 ]
