@@ -36318,5 +36318,19 @@
     "answer": "THE TRIAL OF THE CHICAGO 7",
     "year": "2020",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795463093/scoopcast_frames/The_Empire_2024.jpg",
+    "answer": "THE EMPIRE",
+    "year": "2024",
+    "tag": "new"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795463134/scoopcast_frames/The_Fabulous_Baron_Munchausen_1962.jpg",
+    "answer": "THE FABULOUS BARON MUNCHAUSEN",
+    "year": "1962",
+    "tag": "classic"
   }
 ]

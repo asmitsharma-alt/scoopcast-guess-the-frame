@@ -20,7 +20,7 @@ export interface CatalogItem {
 }
 
 export const CATALOG: CatalogItem[] = [
-  // ── Guess The Frame (3137 Dynamic Cinema Frames) ──
+  // ── Guess The Frame (3139 Dynamic Cinema Frames) ──
   {
     id: "f_1",
     category: "frames",
@@ -28252,6 +28252,24 @@ export const CATALOG: CatalogItem[] = [
     content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795237859/scoopcast_frames/The_Trial_of_the_Chicago_7_2020.jpg",
     answer: "THE TRIAL OF THE CHICAGO 7",
     year: "2020",
+    tag: "classic"
+  },
+  {
+    id: "f_3138",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795463093/scoopcast_frames/The_Empire_2024.jpg",
+    answer: "THE EMPIRE",
+    year: "2024",
+    tag: "new"
+  },
+  {
+    id: "f_3139",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795463134/scoopcast_frames/The_Fabulous_Baron_Munchausen_1962.jpg",
+    answer: "THE FABULOUS BARON MUNCHAUSEN",
+    year: "1962",
     tag: "classic"
   },
 
