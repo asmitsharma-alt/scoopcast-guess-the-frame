@@ -36332,5 +36332,12 @@
     "answer": "THE FABULOUS BARON MUNCHAUSEN",
     "year": "1962",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795507014/scoopcast_frames/Cyrano_2021.jpg",
+    "answer": "CYRANO",
+    "year": "2021",
+    "tag": "classic"
   }
 ]
