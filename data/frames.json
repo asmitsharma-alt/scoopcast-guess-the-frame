@@ -36339,5 +36339,12 @@
     "answer": "CYRANO",
     "year": "2021",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795588340/scoopcast_frames/The_Confession_1970.jpg",
+    "answer": "THE CONFESSION",
+    "year": "1970",
+    "tag": "classic"
   }
 ]
