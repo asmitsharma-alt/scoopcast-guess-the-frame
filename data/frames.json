@@ -36346,5 +36346,12 @@
     "answer": "THE CONFESSION",
     "year": "1970",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795674246/scoopcast_frames/Kanal_1957.jpg",
+    "answer": "KANAL",
+    "year": "1957",
+    "tag": "classic"
   }
 ]
