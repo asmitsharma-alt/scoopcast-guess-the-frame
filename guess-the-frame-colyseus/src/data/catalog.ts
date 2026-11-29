@@ -20,7 +20,7 @@ export interface CatalogItem {
 }
 
 export const CATALOG: CatalogItem[] = [
-  // ── Guess The Frame (3144 Dynamic Cinema Frames) ──
+  // ── Guess The Frame (3145 Dynamic Cinema Frames) ──
   {
     id: "f_1",
     category: "frames",
@@ -28315,6 +28315,15 @@ export const CATALOG: CatalogItem[] = [
     content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795845206/scoopcast_frames/Catherine_Called_Birdy_2022.jpg",
     answer: "CATHERINE CALLED BIRDY",
     year: "2022",
+    tag: "classic"
+  },
+  {
+    id: "f_3145",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1795970428/scoopcast_frames/Force_of_Evil_1948.jpg",
+    answer: "FORCE OF EVIL",
+    year: "1948",
     tag: "classic"
   },
 
