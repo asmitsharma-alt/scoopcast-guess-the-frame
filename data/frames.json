@@ -36381,5 +36381,12 @@
     "answer": "THE TALL T",
     "year": "1957",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1796218090/scoopcast_frames/Snow_White_and_the_Seven_Dwarfs_1937.jpg",
+    "answer": "SNOW WHITE AND THE SEVEN DWARFS",
+    "year": "1937",
+    "tag": "classic"
   }
 ]
