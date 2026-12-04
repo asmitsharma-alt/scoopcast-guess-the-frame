@@ -20,7 +20,7 @@ export interface CatalogItem {
 }
 
 export const CATALOG: CatalogItem[] = [
-  // ── Guess The Frame (3147 Dynamic Cinema Frames) ──
+  // ── Guess The Frame (3148 Dynamic Cinema Frames) ──
   {
     id: "f_1",
     category: "frames",
@@ -28342,6 +28342,15 @@ export const CATALOG: CatalogItem[] = [
     content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1796218090/scoopcast_frames/Snow_White_and_the_Seven_Dwarfs_1937.jpg",
     answer: "SNOW WHITE AND THE SEVEN DWARFS",
     year: "1937",
+    tag: "classic"
+  },
+  {
+    id: "f_3148",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1796387417/scoopcast_frames/Hotel_2004.jpg",
+    answer: "HOTEL",
+    year: "2004",
     tag: "classic"
   },
 

@@ -36388,5 +36388,12 @@
     "answer": "SNOW WHITE AND THE SEVEN DWARFS",
     "year": "1937",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1796387417/scoopcast_frames/Hotel_2004.jpg",
+    "answer": "HOTEL",
+    "year": "2004",
+    "tag": "classic"
   }
 ]
