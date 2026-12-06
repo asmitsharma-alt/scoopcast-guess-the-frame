@@ -36395,5 +36395,12 @@
     "answer": "HOTEL",
     "year": "2004",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1796534434/scoopcast_frames/Secret_Beyond_The_Door_1947.jpg",
+    "answer": "SECRET BEYOND THE DOOR",
+    "year": "1947",
+    "tag": "classic"
   }
 ]
