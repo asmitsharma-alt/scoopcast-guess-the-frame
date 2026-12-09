@@ -36402,5 +36402,12 @@
     "answer": "SECRET BEYOND THE DOOR",
     "year": "1947",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1796780189/scoopcast_frames/The_Interpreter_2005.jpg",
+    "answer": "THE INTERPRETER",
+    "year": "2005",
+    "tag": "classic"
   }
 ]
