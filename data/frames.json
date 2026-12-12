@@ -36416,5 +36416,12 @@
     "answer": "LEATHERFACE",
     "year": "2017",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1797118623/scoopcast_frames/Design_For_Living_1933.jpg",
+    "answer": "DESIGN FOR LIVING",
+    "year": "1933",
+    "tag": "classic"
   }
 ]
