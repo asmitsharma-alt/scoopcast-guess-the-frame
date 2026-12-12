@@ -36409,5 +36409,12 @@
     "answer": "THE INTERPRETER",
     "year": "2005",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1797037401/scoopcast_frames/Leatherface_2017.jpg",
+    "answer": "LEATHERFACE",
+    "year": "2017",
+    "tag": "classic"
   }
 ]
