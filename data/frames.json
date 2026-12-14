@@ -36423,5 +36423,12 @@
     "answer": "DESIGN FOR LIVING",
     "year": "1933",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1797228079/scoopcast_frames/Border_Incident_1949.jpg",
+    "answer": "BORDER INCIDENT",
+    "year": "1949",
+    "tag": "classic"
   }
 ]
