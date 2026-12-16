@@ -36430,5 +36430,12 @@
     "answer": "BORDER INCIDENT",
     "year": "1949",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1797391416/scoopcast_frames/King_Richard_2021.jpg",
+    "answer": "KING RICHARD",
+    "year": "2021",
+    "tag": "classic"
   }
 ]
