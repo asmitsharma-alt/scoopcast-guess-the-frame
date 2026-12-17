@@ -20,7 +20,7 @@ export interface CatalogItem {
 }
 
 export const CATALOG: CatalogItem[] = [
-  // ── Guess The Frame (3155 Dynamic Cinema Frames) ──
+  // ── Guess The Frame (3156 Dynamic Cinema Frames) ──
   {
     id: "f_1",
     category: "frames",
@@ -28414,6 +28414,15 @@ export const CATALOG: CatalogItem[] = [
     content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1797446145/scoopcast_frames/Lupin_III_The_Castle_of_Cagliostro_1979.jpg",
     answer: "LUPIN III: THE CASTLE OF CAGLIOSTRO",
     year: "1979",
+    tag: "classic"
+  },
+  {
+    id: "f_3156",
+    category: "frames",
+    type: "image",
+    content: "https://res.cloudinary.com/nvwgbyr3/image/upload/v1797480974/scoopcast_frames/A_Bittersweet_Life_2005.jpg",
+    answer: "A BITTERSWEET LIFE",
+    year: "2005",
     tag: "classic"
   },
 
