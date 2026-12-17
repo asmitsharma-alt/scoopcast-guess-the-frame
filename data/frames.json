@@ -36451,5 +36451,12 @@
     "answer": "A BITTERSWEET LIFE",
     "year": "2005",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1797538477/scoopcast_frames/The_Man_From_Laramie_1955.jpg",
+    "answer": "THE MAN FROM LARAMIE",
+    "year": "1955",
+    "tag": "classic"
   }
 ]
