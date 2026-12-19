@@ -36458,5 +36458,12 @@
     "answer": "THE MAN FROM LARAMIE",
     "year": "1955",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1797651062/scoopcast_frames/Scream_VI_2023.jpg",
+    "answer": "SCREAM VI",
+    "year": "2023",
+    "tag": "classic"
   }
 ]
