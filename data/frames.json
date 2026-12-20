@@ -36465,5 +36465,12 @@
     "answer": "SCREAM VI",
     "year": "2023",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1797736458/scoopcast_frames/The_Big_City_1963.jpg",
+    "answer": "THE BIG CITY",
+    "year": "1963",
+    "tag": "classic"
   }
 ]
