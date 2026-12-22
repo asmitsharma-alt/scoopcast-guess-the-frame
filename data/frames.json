@@ -36493,5 +36493,12 @@
     "answer": "BROTHER",
     "year": "2022",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1797973976/scoopcast_frames/Tokyo_Story_1953.jpg",
+    "answer": "TOKYO STORY",
+    "year": "1953",
+    "tag": "classic"
   }
 ]
