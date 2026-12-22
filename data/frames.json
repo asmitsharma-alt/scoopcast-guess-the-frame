@@ -36486,5 +36486,12 @@
     "answer": "THE ANIMAL KINGDOM",
     "year": "2023",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1797916179/scoopcast_frames/Brother_2022.jpg",
+    "answer": "BROTHER",
+    "year": "2022",
+    "tag": "classic"
   }
 ]
