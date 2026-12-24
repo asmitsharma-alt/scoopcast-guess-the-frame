@@ -36500,5 +36500,12 @@
     "answer": "TOKYO STORY",
     "year": "1953",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1798086799/scoopcast_frames/Brotherhood_of_the_Wolf_2001.jpg",
+    "answer": "BROTHERHOOD OF THE WOLF",
+    "year": "2001",
+    "tag": "classic"
   }
 ]
