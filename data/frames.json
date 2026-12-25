@@ -36507,5 +36507,12 @@
     "answer": "BROTHERHOOD OF THE WOLF",
     "year": "2001",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1798172001/scoopcast_frames/The_Shop_Around_The_Corner_1940.jpg",
+    "answer": "THE SHOP AROUND THE CORNER",
+    "year": "1940",
+    "tag": "classic"
   }
 ]
