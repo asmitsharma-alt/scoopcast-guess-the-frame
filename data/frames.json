@@ -36514,5 +36514,12 @@
     "answer": "THE SHOP AROUND THE CORNER",
     "year": "1940",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1798431461/scoopcast_frames/Closely_Watched_Trains_1966.jpg",
+    "answer": "CLOSELY WATCHED TRAINS",
+    "year": "1966",
+    "tag": "classic"
   }
 ]
