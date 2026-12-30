@@ -36535,5 +36535,12 @@
     "answer": "THE PAINTED BIRD",
     "year": "2019",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1798667195/scoopcast_frames/Last_Embrace_1979.jpg",
+    "answer": "LAST EMBRACE",
+    "year": "1979",
+    "tag": "classic"
   }
 ]
