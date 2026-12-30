@@ -36528,5 +36528,12 @@
     "answer": "FROM UP ON POPPY HILL",
     "year": "2011",
     "tag": "classic"
+  },
+  {
+    "type": "image",
+    "content": "https://res.cloudinary.com/nvwgbyr3/image/upload/v1798605359/scoopcast_frames/The_Painted_Bird_2019.jpg",
+    "answer": "THE PAINTED BIRD",
+    "year": "2019",
+    "tag": "classic"
   }
 ]
